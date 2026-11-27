@@ -2,6 +2,7 @@ import SwiftUI
 
 @main
 struct OhmworkApp: App {
+    @UIApplicationDelegateAdaptor(AppOrientationDelegate.self) private var appDelegate
     @State private var progress = ProgressStore()
     @State private var settings = AppSettings()
     @State private var router = AppRouter()

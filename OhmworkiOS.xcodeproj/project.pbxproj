@@ -25,6 +25,7 @@
 		1CD2A43E44BD4AAB58D3B01D /* BatteryLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F04325A64C3304A3AB0299 /* BatteryLab.swift */; };
 		1D2B9611998201EF6CE5B163 /* OpampGainLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 467D793B923AED9094F37738 /* OpampGainLab.swift */; };
 		1FFD01727930E79B67C76D12 /* Films in Resources */ = {isa = PBXBuildFile; fileRef = E8419F1DE77E4D1D718C3D5E /* Films */; };
+		20AC43F3A9C08854A210124A /* OrientationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EDCBC208D1C29CD00150768 /* OrientationController.swift */; };
 		2235C437744A64D1EAC43968 /* ToolsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F4C56D774114114FA6FD87B /* ToolsListView.swift */; };
 		225E9C61F812062164ED8E66 /* I2cFrameLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6F7AF1F92F7078A4402543 /* I2cFrameLab.swift */; };
 		2326C6CDD93B0FDEE2CD0FC3 /* SymbolVariantsFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD818D9BE3E3694864137118 /* SymbolVariantsFigure.swift */; };
@@ -177,6 +178,7 @@
 		29CAEF5EFE0DE6C1A76A8C69 /* RfKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RfKit.swift; sourceTree = "<group>"; };
 		29DBF631AEFE15338D96442F /* RcChargeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RcChargeLab.swift; sourceTree = "<group>"; };
 		2AA38923A77165388628E9D8 /* UartWiringFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UartWiringFigure.swift; sourceTree = "<group>"; };
+		2EDCBC208D1C29CD00150768 /* OrientationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrientationController.swift; sourceTree = "<group>"; };
 		2F71D149D51855711FD4276C /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
 		3046B0E75DAEDEB5A46ECBA3 /* BjtSwitchLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BjtSwitchLab.swift; sourceTree = "<group>"; };
 		323A6098E0598CDE3AD270E0 /* GainBandwidthLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GainBandwidthLab.swift; sourceTree = "<group>"; };
@@ -510,6 +512,7 @@
 				C4C7056ED7CEC2F36845B3A1 /* AppRouter.swift */,
 				349208BCC81CF5AE75205798 /* MainTabView.swift */,
 				1014BEAD39F2467C922D57FC /* OhmworkApp.swift */,
+				2EDCBC208D1C29CD00150768 /* OrientationController.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -851,6 +854,7 @@
 				DC31FFFAA9C25726147FD4BA /* OhmsLawLab.swift in Sources */,
 				9714F322D402EC0EEFD10116 /* OhmworkApp.swift in Sources */,
 				1D2B9611998201EF6CE5B163 /* OpampGainLab.swift in Sources */,
+				20AC43F3A9C08854A210124A /* OrientationController.swift in Sources */,
 				A4F2F243E5CCEC4E27126000 /* OutputStageLab.swift in Sources */,
 				B2AC67A274FB6211C39CC669 /* PhaseShiftLab.swift in Sources */,
 				94816C66F4E888BC079D2FC6 /* PowerBudgetLab.swift in Sources */,
