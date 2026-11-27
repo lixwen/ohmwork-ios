@@ -1,0 +1,1160 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0234515061ED1C57041A6A16 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349208BCC81CF5AE75205798 /* MainTabView.swift */; };
+		02FE53B33741A40A2C5DA482 /* UartFrameLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F33B57E70E2CB7630A3C609 /* UartFrameLab.swift */; };
+		048A12B8AD199C56BAD2B1B8 /* DiodeCurveLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C71E32EB34178C18D6905F /* DiodeCurveLab.swift */; };
+		077976D8363BE711D1E7B98C /* AveragingLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870EBCFE253B00C73A14A262 /* AveragingLab.swift */; };
+		0B6A5FA247303B6D8FB0D609 /* ResonanceLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC46090DA339360A9916D9E4 /* ResonanceLab.swift */; };
+		0C8A185224D8D96479067173 /* AntennaLengthLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFE33AC71E43D35AAD8BA66 /* AntennaLengthLab.swift */; };
+		0CE2BEDF568526916AAFCA10 /* TraceWidthLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 973B5E1FB19A22E98893EC5F /* TraceWidthLab.swift */; };
+		0DBF90FE2D25D02A109B6583 /* SchematicWalkLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD87FAF13E9BD9F2800C781 /* SchematicWalkLab.swift */; };
+		0DC497C431CCBFA8D5567156 /* LogicGateLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613C703C147E9CCB84DAD611 /* LogicGateLab.swift */; };
+		11CF153B3D973E25B02F71D9 /* ImpedancePhaseLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0574F8AC32F093EB05C937FB /* ImpedancePhaseLab.swift */; };
+		12AAF1EC286E5FBF72F71FFF /* SIFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5F3295E236BF0D291624753 /* SIFormat.swift */; };
+		12C7BB76DF0423CBC427889D /* DecouplingLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F83B87C7EE0F636B9976176 /* DecouplingLab.swift */; };
+		166EF4EC2EA855E32E83AA1A /* TiltLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00B9CC5BCFA8D4E145A711D /* TiltLab.swift */; };
+		19990818C14EA34DB4D72547 /* LinkBudgetLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A79AED6D27851F04ACA6DB4 /* LinkBudgetLab.swift */; };
+		1C9F8C716A44201B067A9861 /* DebounceLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FBF37F3AE33C942FF7B289A /* DebounceLab.swift */; };
+		1CD2A43E44BD4AAB58D3B01D /* BatteryLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F04325A64C3304A3AB0299 /* BatteryLab.swift */; };
+		1D2B9611998201EF6CE5B163 /* OpampGainLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 467D793B923AED9094F37738 /* OpampGainLab.swift */; };
+		1FFD01727930E79B67C76D12 /* Films in Resources */ = {isa = PBXBuildFile; fileRef = E8419F1DE77E4D1D718C3D5E /* Films */; };
+		2235C437744A64D1EAC43968 /* ToolsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F4C56D774114114FA6FD87B /* ToolsListView.swift */; };
+		225E9C61F812062164ED8E66 /* I2cFrameLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6F7AF1F92F7078A4402543 /* I2cFrameLab.swift */; };
+		2326C6CDD93B0FDEE2CD0FC3 /* SymbolVariantsFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD818D9BE3E3694864137118 /* SymbolVariantsFigure.swift */; };
+		27991229376FDDB16D45518E /* ReferenceTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2BBB30DB105EDAC9EAFB210 /* ReferenceTabView.swift */; };
+		29E92C5E1F5FCEFAC7162635 /* PowerGroundFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CEEB6ED81D197BA5552E38B /* PowerGroundFigure.swift */; };
+		2CDC80BB70DC374350F722EA /* SeriesParallelLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A589B2930A8348BF1220984 /* SeriesParallelLab.swift */; };
+		2D4C13B606336F1B3BF52DD6 /* SchmittLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4A85DE84BDBB4A40CB00D9A /* SchmittLab.swift */; };
+		2F29BD4B1B8E131DE1DA453C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 66BD15EDCA692ACDE388983E /* Assets.xcassets */; };
+		3587364FA7A593D16C3958AF /* RelayDriverFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80BF304555519A76D0DDF563 /* RelayDriverFigure.swift */; };
+		371B71A2027795E7337A7F56 /* AppStores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AE4E39C79A6E53639EC002A /* AppStores.swift */; };
+		3B0930DB07857D27981BE93D /* SpiBusFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1375DB68988317ADC6744AF2 /* SpiBusFigure.swift */; };
+		3BDE0FD09722F5192E81944B /* DipolePatternLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5FE98B62E38CD826626551 /* DipolePatternLab.swift */; };
+		3D8208D009CCC14FB35197BC /* NtcLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2181ED139DD7009706D1E2EB /* NtcLab.swift */; };
+		4098AF3BC177AC693F0E9406 /* UartWiringFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AA38923A77165388628E9D8 /* UartWiringFigure.swift */; };
+		421C8D6F9A9313C2CD3335AE /* ChapterDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55FF19B5E426596C72AB75E4 /* ChapterDetailView.swift */; };
+		4231EE19C1A8715C35115063 /* ContentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA1BF7D4B13974C0780FB88 /* ContentRepository.swift */; };
+		4D564FAF39128603346F2430 /* IntegrityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B33C07AE5AA22881F0C86DA /* IntegrityTests.swift */; };
+		4DAFD6669131BAB34E2FBCB0 /* LoopInductanceLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9636185D73C1F276217E0ED /* LoopInductanceLab.swift */; };
+		4DDBEEE2B999CF42EDBC2D95 /* BatteryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28A6B0004D0C8D9458F7EA35 /* BatteryModel.swift */; };
+		4EC4FF620A52E68963A83E46 /* SymbolStylesFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E56E927D15A45A179E15BE /* SymbolStylesFigure.swift */; };
+		4F1B88E4F628758F233E8B6C /* ModulationLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E49700DA7F669D9DB21ACF /* ModulationLab.swift */; };
+		503267AD0AC3DE64C7F681B5 /* LoggerBlockDiagram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56BEA1B981A3A8CB27461816 /* LoggerBlockDiagram.swift */; };
+		521CC33B29CD6E60E81310C8 /* LogicLevelLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF80D86D5058EA79FF15A60 /* LogicLevelLab.swift */; };
+		5503B8538C96B1796F502191 /* KclNodeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59443AFF658BB3BA634B8547 /* KclNodeLab.swift */; };
+		555DC26A7A5B01176A000D65 /* MultimeterLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB4E7A1FA4F67A486B6A810 /* MultimeterLab.swift */; };
+		5A3704098763CB2DDC84E02B /* ColorCodeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D0C189EF7C07A71E533C88F /* ColorCodeLab.swift */; };
+		6139EA440A37CA621818B268 /* LearnHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7407D21A3B8F9008892A731 /* LearnHomeView.swift */; };
+		61462B2ABBC50B8E6F68802B /* WidgetRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C93B599992AAC93965B2FF /* WidgetRegistry.swift */; };
+		63295F1E45CC61F9599756FB /* ComparatorLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFDEB9DA3E2C1F57C01480EC /* ComparatorLab.swift */; };
+		63831BC86A8A5A0CD30FD047 /* DatasheetCheckLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCFC12585E3F62FADB6427D /* DatasheetCheckLab.swift */; };
+		643FE47A0D54B60040B6C647 /* CurriculumModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 785F87F178B4BAA44AA25A91 /* CurriculumModels.swift */; };
+		656710FCE0A545F128D069F4 /* RfKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29CAEF5EFE0DE6C1A76A8C69 /* RfKit.swift */; };
+		67959D62B71A9350FB225260 /* Data in Resources */ = {isa = PBXBuildFile; fileRef = 0C6D3266408A94873BBEE7A6 /* Data */; };
+		694E705864FD7F3775629163 /* DecibelLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FC3E92BD20FA0877097F6D8 /* DecibelLab.swift */; };
+		6C111646F1525B136A25B171 /* InductorKickLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519891DF6CCFBFAFDCDF62A8 /* InductorKickLab.swift */; };
+		6DCAAEC96080163D72875F48 /* RectifierLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6307DD2BDD62C7D7AE5357B7 /* RectifierLab.swift */; };
+		6EEEFDA4DD41E8D22E3B3441 /* SchematicsKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB53331F8127E55C302FC39C /* SchematicsKit.swift */; };
+		6F5F502879DADA810C541860 /* StackupLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC188C01880D5F5AAFB204EC /* StackupLab.swift */; };
+		6F6F2073D4FB253182DCA94A /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 664B47E461A16B85F8369320 /* SettingsSheetView.swift */; };
+		7242AA376F91AADA9AD432EC /* NetLabelFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07117CB2DCB4E3EBB5B3ADCA /* NetLabelFigure.swift */; };
+		72A7A65C2581F99D503D591F /* WaterCircuitLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889B469C90C62906EA2F4CAA /* WaterCircuitLab.swift */; };
+		760FB52706FAE9186223003E /* LedResistorLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81039DEF9FAAAA66E24B239D /* LedResistorLab.swift */; };
+		765D89C8F3AB060700A5ABD4 /* PwmLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 150A83075CEE67602F01EE89 /* PwmLab.swift */; };
+		78C81C5B2F2C27810BFC4ADF /* Timer555Inside.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82707DC81EBFD46D0B110BF4 /* Timer555Inside.swift */; };
+		79AA07FF2992D5E9E9716B13 /* DFlipFlopLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A28F27B853C1C44E3F47B1F /* DFlipFlopLab.swift */; };
+		7B4C8AA8786135C3AACF9A0D /* GainBandwidthLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323A6098E0598CDE3AD270E0 /* GainBandwidthLab.swift */; };
+		7E0D9B5DFDD30164DD380E99 /* NativeQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5BCC49AE2577C47944E2236 /* NativeQuizView.swift */; };
+		7EAB6CC2F4D8F3C1C1936B03 /* PowerLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B334596D5789D8929E601B /* PowerLab.swift */; };
+		8043450199E64370405DF991 /* WavelengthLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6433445FA82EE33E307F628 /* WavelengthLab.swift */; };
+		84606D05490904110FE01C3E /* BinaryAdderLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3709718AE1B5D4A4FFADDE9 /* BinaryAdderLab.swift */; };
+		856E94F9506D21DF3EBCF19B /* Timer555Lab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A89C0E84D475ABBE89C66E3 /* Timer555Lab.swift */; };
+		85AE22C53D3AC81C5F880686 /* I2cPullupLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB675E2C2B9561C248091DB /* I2cPullupLab.swift */; };
+		88D1CE1CE332995C3E691B06 /* RcChargeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DBF631AEFE15338D96442F /* RcChargeLab.swift */; };
+		8B9A8DF3C0B19422383BDD68 /* LabTimingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAF70944CA4F79CA74BC9DC1 /* LabTimingView.swift */; };
+		8BC6857C79DB7E30309E0E01 /* SensorChainLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C0D94C2E8404524C2056F1 /* SensorChainLab.swift */; };
+		8F48D5E02FBF5F27668E27AC /* VoltageDividerLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18139CFDAF9DC60745603E36 /* VoltageDividerLab.swift */; };
+		9120C7C1530A7D11137154C6 /* NativeMathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF694E5C05C86DC47D495935 /* NativeMathView.swift */; };
+		9429675EF1E05ACC3A20D101 /* NativeFilmPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E4968BAC6734C2387827BE3 /* NativeFilmPlayerView.swift */; };
+		94816C66F4E888BC079D2FC6 /* PowerBudgetLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0033A4217F5FE01337A3EF59 /* PowerBudgetLab.swift */; };
+		954032F60769AD89095A140B /* RichTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0635DFB7F5BFFB64A0D6AA96 /* RichTextView.swift */; };
+		9714F322D402EC0EEFD10116 /* OhmworkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1014BEAD39F2467C922D57FC /* OhmworkApp.swift */; };
+		98BBD716425BD92405C01A09 /* SchematicCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = E577A2B5FEC1EB78A42A2C64 /* SchematicCanvas.swift */; };
+		9AA4DC51411E7907D8934407 /* LdoLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3974A54267A214B0F93602 /* LdoLab.swift */; };
+		9ECB62903F20B1B65241E98A /* LabChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C6B6BEE6AA116DCFDECA17 /* LabChrome.swift */; };
+		A14C828B96A6167B796F7DE6 /* ReferenceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342B0AC2FBD5C4A95646928A /* ReferenceModels.swift */; };
+		A4F2F243E5CCEC4E27126000 /* OutputStageLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD23382AB850B0A80F47585F /* OutputStageLab.swift */; };
+		A5B52DE9AA74647351EAF6E2 /* LessonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A38F4746B53D6CA4C73EDAE5 /* LessonDetailView.swift */; };
+		A656E51754065C91B25F0FBC /* FollowerLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E6A6D149548E4BFB5F92709 /* FollowerLab.swift */; };
+		A840E4D0E57AAE532EBB3FE1 /* SevenSegLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 983A30FE748ED5667D096822 /* SevenSegLab.swift */; };
+		AA3476871E129B2A64B8FC8C /* SpiLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBFF07761F13913E9CF47E4 /* SpiLab.swift */; };
+		AA4E561430B53AC7BE09C9E9 /* ScopeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8466D796E18D8C1B8E619CE7 /* ScopeLab.swift */; };
+		AC10AA4DBA14F96997168294 /* FuseLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E6254E9A3C06C65986E29D /* FuseLab.swift */; };
+		AD96CAF4ED2FAFA798E90A6B /* BuckBoostLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15355DADD8F9BD09421F3236 /* BuckBoostLab.swift */; };
+		AFBE91B24D54C263A673E9E8 /* I2cBusFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5D255CB217860860443405 /* I2cBusFigure.swift */; };
+		B124DFB2F39879FE89D059D4 /* EncoderLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197CE887950CC19850F7D741 /* EncoderLab.swift */; };
+		B2AC67A274FB6211C39CC669 /* PhaseShiftLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = E15A8A407A6758CC1D3DE5E7 /* PhaseShiftLab.swift */; };
+		B45E9A34C388C42BF42DC369 /* UltrasonicLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FF5BB409537F66EB9FE613 /* UltrasonicLab.swift */; };
+		BC810551782D537F318BD8FD /* SearchTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C681489719C262057E6D69D3 /* SearchTabView.swift */; };
+		BCE60519AA1DB65085F138CA /* SwitchSidesFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2DEDA01B204D4C454957453 /* SwitchSidesFigure.swift */; };
+		BFE9DBD20F7860A28C2852C2 /* ReturnPathLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32EC66B15792CC0FC04BB0D4 /* ReturnPathLab.swift */; };
+		C305A1CE9E4AE35BA6B8A3E9 /* DesignFlowLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650378CAED10F75A1729B070 /* DesignFlowLab.swift */; };
+		C7D8833787FFFCFAFC5DF946 /* DifferentialLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902727EEE3FF120297D9232C /* DifferentialLab.swift */; };
+		C7EA12A06A34D99CA673556E /* McuShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 649113E6CA781307D04D8253 /* McuShared.swift */; };
+		CB470E055AE8F67C849E1611 /* BlockExplorerLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0251507CCF555F2CF014E70 /* BlockExplorerLab.swift */; };
+		CB74EF78DEA959ECC3D79623 /* ReflectionLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD310EF40D35806B22F1C3F /* ReflectionLab.swift */; };
+		CF28C137CD8D55E08D9D7BA5 /* SymbolQuizLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B81FE6F58242654BE9C6C0A /* SymbolQuizLab.swift */; };
+		CFA9B193131EC78234F83A28 /* AdcLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A7D00C5ECAE09C67964BBD /* AdcLab.swift */; };
+		D0DCCCA63805E29C844B6445 /* PullResistorLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BA5B66CD157063BFB35FE5D /* PullResistorLab.swift */; };
+		D182ABD9A2D3662AA4CC75E4 /* LabPlotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C692081A0F392F4D274B47CC /* LabPlotView.swift */; };
+		D2ECAAABA7DA50E84995E541 /* MosfetSwitchLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12353967B25403F33C972F4D /* MosfetSwitchLab.swift */; };
+		D70E0203D6AA7B6C639F7699 /* ConstellationLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73963F10FC585E2DC5BBD28 /* ConstellationLab.swift */; };
+		D7E38447794DF2333B8A0515 /* BatteryLifeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9813EF599E6EC006AE94F0A1 /* BatteryLifeLab.swift */; };
+		DC31FFFAA9C25726147FD4BA /* OhmsLawLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D08D776F666B9B33AECECD5 /* OhmsLawLab.swift */; };
+		DD3DC5442FE411E64DE5AABA /* SmdCodeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5642A0FE6152AC83A9FD80FE /* SmdCodeLab.swift */; };
+		DD5E9BEC9FBEBC02AF5DE7DA /* ChargeLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3857EEE8ED64295F8C7F4809 /* ChargeLab.swift */; };
+		DD9F500FDFDF1F051A1FECCB /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F71D149D51855711FD4276C /* CoreTests.swift */; };
+		E0A072DC2FE1EE05FE2984AF /* SensorNoise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C6A6022B5F66305C96CA326 /* SensorNoise.swift */; };
+		E3F27B84DB83299422679B2A /* LabTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7F80139025D2C97B23902CA /* LabTheme.swift */; };
+		E566971EBC36C2EC2649897A /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C7056ED7CEC2F36845B3A1 /* AppRouter.swift */; };
+		E774101883CEB7521E45034B /* RelayLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 534FC0B7B1086DD5767C877B /* RelayLab.swift */; };
+		E873D5BDFA97EB767811C255 /* LdrLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBF1551F83D03E0F7EA605CE /* LdrLab.swift */; };
+		E891F35C872E9649A4ABB317 /* CommonEmitterLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BCB087534677E3A8711DF1A /* CommonEmitterLab.swift */; };
+		EA644B7331B5E391894FB824 /* BjtSwitchLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3046B0E75DAEDEB5A46ECBA3 /* BjtSwitchLab.swift */; };
+		ED4655E4D2F538901E3F14E7 /* WheatstoneLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B997D7BBEB84C44D2FC267C6 /* WheatstoneLab.swift */; };
+		EDEAFAFC1CDDAB485ACE0FD5 /* RingingLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF368D164A42FCB7BD8BDF97 /* RingingLab.swift */; };
+		F074E735B7B337C1D8AA863D /* RcFilterLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = D08DE9EAC9DE637C0EB8926C /* RcFilterLab.swift */; };
+		F223195683C2E56DF56B8AF4 /* DeratingFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A96D749D7983CA77C96C57 /* DeratingFigure.swift */; };
+		F259A0D87E24C5DECE6245C8 /* ZenerLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A206FC9FCED09AA956D812D /* ZenerLab.swift */; };
+		F2B018D821F3F2F4AF39B455 /* ReactanceLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA19164621AE96A3CE2F8F2 /* ReactanceLab.swift */; };
+		F63B559694A6F7511444E18E /* WaveformLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4B9DF8FA6152E67ED7A9D72 /* WaveformLab.swift */; };
+		F6F0671D135A5BC7F03FE07A /* CircuitMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAE063C11FB6076C417DFF5B /* CircuitMath.swift */; };
+		F7297A15FAC0150C69621FEB /* CounterShiftLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 855DAE5B7A1E142A34584744 /* CounterShiftLab.swift */; };
+		F8D76020562B22F0ABC391F3 /* MosfetGateFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED7A2652F2CE66C45DEB7408 /* MosfetGateFigure.swift */; };
+		F90589ECF22321B174546F7F /* FourierLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A56F4E879747EC470F16F9D5 /* FourierLab.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DBF33A1FB38C8CF6FC52A94D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9AB1B892B850C9E4305FB82 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67169D3590998CFCF6471E0D;
+			remoteInfo = OhmworkiOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0033A4217F5FE01337A3EF59 /* PowerBudgetLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerBudgetLab.swift; sourceTree = "<group>"; };
+		0574F8AC32F093EB05C937FB /* ImpedancePhaseLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpedancePhaseLab.swift; sourceTree = "<group>"; };
+		0635DFB7F5BFFB64A0D6AA96 /* RichTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RichTextView.swift; sourceTree = "<group>"; };
+		07117CB2DCB4E3EBB5B3ADCA /* NetLabelFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetLabelFigure.swift; sourceTree = "<group>"; };
+		0A89C0E84D475ABBE89C66E3 /* Timer555Lab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timer555Lab.swift; sourceTree = "<group>"; };
+		0C6D3266408A94873BBEE7A6 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Data; path = Resources/Data; sourceTree = SOURCE_ROOT; };
+		0E6A6D149548E4BFB5F92709 /* FollowerLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowerLab.swift; sourceTree = "<group>"; };
+		0F4C56D774114114FA6FD87B /* ToolsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsListView.swift; sourceTree = "<group>"; };
+		1014BEAD39F2467C922D57FC /* OhmworkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OhmworkApp.swift; sourceTree = "<group>"; };
+		12353967B25403F33C972F4D /* MosfetSwitchLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MosfetSwitchLab.swift; sourceTree = "<group>"; };
+		1375DB68988317ADC6744AF2 /* SpiBusFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiBusFigure.swift; sourceTree = "<group>"; };
+		150A83075CEE67602F01EE89 /* PwmLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PwmLab.swift; sourceTree = "<group>"; };
+		15355DADD8F9BD09421F3236 /* BuckBoostLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuckBoostLab.swift; sourceTree = "<group>"; };
+		17AB110377F88C4C27982B25 /* OhmworkiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OhmworkiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		18139CFDAF9DC60745603E36 /* VoltageDividerLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoltageDividerLab.swift; sourceTree = "<group>"; };
+		197CE887950CC19850F7D741 /* EncoderLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncoderLab.swift; sourceTree = "<group>"; };
+		1A589B2930A8348BF1220984 /* SeriesParallelLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesParallelLab.swift; sourceTree = "<group>"; };
+		1D08D776F666B9B33AECECD5 /* OhmsLawLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OhmsLawLab.swift; sourceTree = "<group>"; };
+		1E4968BAC6734C2387827BE3 /* NativeFilmPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeFilmPlayerView.swift; sourceTree = "<group>"; };
+		1F33B57E70E2CB7630A3C609 /* UartFrameLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UartFrameLab.swift; sourceTree = "<group>"; };
+		2181ED139DD7009706D1E2EB /* NtcLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NtcLab.swift; sourceTree = "<group>"; };
+		28A6B0004D0C8D9458F7EA35 /* BatteryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryModel.swift; sourceTree = "<group>"; };
+		29CAEF5EFE0DE6C1A76A8C69 /* RfKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RfKit.swift; sourceTree = "<group>"; };
+		29DBF631AEFE15338D96442F /* RcChargeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RcChargeLab.swift; sourceTree = "<group>"; };
+		2AA38923A77165388628E9D8 /* UartWiringFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UartWiringFigure.swift; sourceTree = "<group>"; };
+		2F71D149D51855711FD4276C /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		3046B0E75DAEDEB5A46ECBA3 /* BjtSwitchLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BjtSwitchLab.swift; sourceTree = "<group>"; };
+		323A6098E0598CDE3AD270E0 /* GainBandwidthLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GainBandwidthLab.swift; sourceTree = "<group>"; };
+		32EC66B15792CC0FC04BB0D4 /* ReturnPathLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReturnPathLab.swift; sourceTree = "<group>"; };
+		342B0AC2FBD5C4A95646928A /* ReferenceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceModels.swift; sourceTree = "<group>"; };
+		349208BCC81CF5AE75205798 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3857EEE8ED64295F8C7F4809 /* ChargeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChargeLab.swift; sourceTree = "<group>"; };
+		3D0C189EF7C07A71E533C88F /* ColorCodeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorCodeLab.swift; sourceTree = "<group>"; };
+		467D793B923AED9094F37738 /* OpampGainLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpampGainLab.swift; sourceTree = "<group>"; };
+		4A28F27B853C1C44E3F47B1F /* DFlipFlopLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DFlipFlopLab.swift; sourceTree = "<group>"; };
+		4BA5B66CD157063BFB35FE5D /* PullResistorLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PullResistorLab.swift; sourceTree = "<group>"; };
+		4C3974A54267A214B0F93602 /* LdoLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LdoLab.swift; sourceTree = "<group>"; };
+		4C6F7AF1F92F7078A4402543 /* I2cFrameLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = I2cFrameLab.swift; sourceTree = "<group>"; };
+		519891DF6CCFBFAFDCDF62A8 /* InductorKickLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InductorKickLab.swift; sourceTree = "<group>"; };
+		534FC0B7B1086DD5767C877B /* RelayLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayLab.swift; sourceTree = "<group>"; };
+		55FF19B5E426596C72AB75E4 /* ChapterDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChapterDetailView.swift; sourceTree = "<group>"; };
+		5642A0FE6152AC83A9FD80FE /* SmdCodeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmdCodeLab.swift; sourceTree = "<group>"; };
+		56BEA1B981A3A8CB27461816 /* LoggerBlockDiagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggerBlockDiagram.swift; sourceTree = "<group>"; };
+		59443AFF658BB3BA634B8547 /* KclNodeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KclNodeLab.swift; sourceTree = "<group>"; };
+		5B33C07AE5AA22881F0C86DA /* IntegrityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrityTests.swift; sourceTree = "<group>"; };
+		5B81FE6F58242654BE9C6C0A /* SymbolQuizLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolQuizLab.swift; sourceTree = "<group>"; };
+		5BCB087534677E3A8711DF1A /* CommonEmitterLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonEmitterLab.swift; sourceTree = "<group>"; };
+		613C703C147E9CCB84DAD611 /* LogicGateLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogicGateLab.swift; sourceTree = "<group>"; };
+		6307DD2BDD62C7D7AE5357B7 /* RectifierLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RectifierLab.swift; sourceTree = "<group>"; };
+		649113E6CA781307D04D8253 /* McuShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = McuShared.swift; sourceTree = "<group>"; };
+		650378CAED10F75A1729B070 /* DesignFlowLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignFlowLab.swift; sourceTree = "<group>"; };
+		664B47E461A16B85F8369320 /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheetView.swift; sourceTree = "<group>"; };
+		66BD15EDCA692ACDE388983E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		66FF5BB409537F66EB9FE613 /* UltrasonicLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UltrasonicLab.swift; sourceTree = "<group>"; };
+		6CEEB6ED81D197BA5552E38B /* PowerGroundFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerGroundFigure.swift; sourceTree = "<group>"; };
+		6FA1BF7D4B13974C0780FB88 /* ContentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentRepository.swift; sourceTree = "<group>"; };
+		6FCFC12585E3F62FADB6427D /* DatasheetCheckLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatasheetCheckLab.swift; sourceTree = "<group>"; };
+		76A96D749D7983CA77C96C57 /* DeratingFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeratingFigure.swift; sourceTree = "<group>"; };
+		785F87F178B4BAA44AA25A91 /* CurriculumModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculumModels.swift; sourceTree = "<group>"; };
+		78C0D94C2E8404524C2056F1 /* SensorChainLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorChainLab.swift; sourceTree = "<group>"; };
+		7A206FC9FCED09AA956D812D /* ZenerLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZenerLab.swift; sourceTree = "<group>"; };
+		7A79AED6D27851F04ACA6DB4 /* LinkBudgetLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkBudgetLab.swift; sourceTree = "<group>"; };
+		80BF304555519A76D0DDF563 /* RelayDriverFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayDriverFigure.swift; sourceTree = "<group>"; };
+		81039DEF9FAAAA66E24B239D /* LedResistorLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedResistorLab.swift; sourceTree = "<group>"; };
+		82707DC81EBFD46D0B110BF4 /* Timer555Inside.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timer555Inside.swift; sourceTree = "<group>"; };
+		8466D796E18D8C1B8E619CE7 /* ScopeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScopeLab.swift; sourceTree = "<group>"; };
+		855DAE5B7A1E142A34584744 /* CounterShiftLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterShiftLab.swift; sourceTree = "<group>"; };
+		870EBCFE253B00C73A14A262 /* AveragingLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AveragingLab.swift; sourceTree = "<group>"; };
+		87DB7C0D3BC009C5FE3C99BE /* OhmworkiOSTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OhmworkiOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		889B469C90C62906EA2F4CAA /* WaterCircuitLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterCircuitLab.swift; sourceTree = "<group>"; };
+		8AE4E39C79A6E53639EC002A /* AppStores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStores.swift; sourceTree = "<group>"; };
+		8BD310EF40D35806B22F1C3F /* ReflectionLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionLab.swift; sourceTree = "<group>"; };
+		8C6A6022B5F66305C96CA326 /* SensorNoise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorNoise.swift; sourceTree = "<group>"; };
+		8FBF37F3AE33C942FF7B289A /* DebounceLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebounceLab.swift; sourceTree = "<group>"; };
+		902727EEE3FF120297D9232C /* DifferentialLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DifferentialLab.swift; sourceTree = "<group>"; };
+		973B5E1FB19A22E98893EC5F /* TraceWidthLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraceWidthLab.swift; sourceTree = "<group>"; };
+		9813EF599E6EC006AE94F0A1 /* BatteryLifeLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryLifeLab.swift; sourceTree = "<group>"; };
+		983A30FE748ED5667D096822 /* SevenSegLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SevenSegLab.swift; sourceTree = "<group>"; };
+		9DB675E2C2B9561C248091DB /* I2cPullupLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = I2cPullupLab.swift; sourceTree = "<group>"; };
+		9EA19164621AE96A3CE2F8F2 /* ReactanceLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReactanceLab.swift; sourceTree = "<group>"; };
+		9F83B87C7EE0F636B9976176 /* DecouplingLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecouplingLab.swift; sourceTree = "<group>"; };
+		9FC3E92BD20FA0877097F6D8 /* DecibelLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecibelLab.swift; sourceTree = "<group>"; };
+		A00B9CC5BCFA8D4E145A711D /* TiltLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TiltLab.swift; sourceTree = "<group>"; };
+		A2B334596D5789D8929E601B /* PowerLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerLab.swift; sourceTree = "<group>"; };
+		A2E6254E9A3C06C65986E29D /* FuseLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuseLab.swift; sourceTree = "<group>"; };
+		A38F4746B53D6CA4C73EDAE5 /* LessonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonDetailView.swift; sourceTree = "<group>"; };
+		A56F4E879747EC470F16F9D5 /* FourierLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FourierLab.swift; sourceTree = "<group>"; };
+		A5C6B6BEE6AA116DCFDECA17 /* LabChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabChrome.swift; sourceTree = "<group>"; };
+		A6433445FA82EE33E307F628 /* WavelengthLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WavelengthLab.swift; sourceTree = "<group>"; };
+		A73963F10FC585E2DC5BBD28 /* ConstellationLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationLab.swift; sourceTree = "<group>"; };
+		A9E56E927D15A45A179E15BE /* SymbolStylesFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolStylesFigure.swift; sourceTree = "<group>"; };
+		AAFE33AC71E43D35AAD8BA66 /* AntennaLengthLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AntennaLengthLab.swift; sourceTree = "<group>"; };
+		AB53331F8127E55C302FC39C /* SchematicsKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchematicsKit.swift; sourceTree = "<group>"; };
+		AC5FE98B62E38CD826626551 /* DipolePatternLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DipolePatternLab.swift; sourceTree = "<group>"; };
+		ACBFF07761F13913E9CF47E4 /* SpiLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiLab.swift; sourceTree = "<group>"; };
+		B4A85DE84BDBB4A40CB00D9A /* SchmittLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchmittLab.swift; sourceTree = "<group>"; };
+		B7C71E32EB34178C18D6905F /* DiodeCurveLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiodeCurveLab.swift; sourceTree = "<group>"; };
+		B7F04325A64C3304A3AB0299 /* BatteryLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryLab.swift; sourceTree = "<group>"; };
+		B997D7BBEB84C44D2FC267C6 /* WheatstoneLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WheatstoneLab.swift; sourceTree = "<group>"; };
+		BC46090DA339360A9916D9E4 /* ResonanceLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResonanceLab.swift; sourceTree = "<group>"; };
+		BF368D164A42FCB7BD8BDF97 /* RingingLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingingLab.swift; sourceTree = "<group>"; };
+		C0251507CCF555F2CF014E70 /* BlockExplorerLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockExplorerLab.swift; sourceTree = "<group>"; };
+		C4C7056ED7CEC2F36845B3A1 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		C5BCC49AE2577C47944E2236 /* NativeQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeQuizView.swift; sourceTree = "<group>"; };
+		C5F3295E236BF0D291624753 /* SIFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SIFormat.swift; sourceTree = "<group>"; };
+		C681489719C262057E6D69D3 /* SearchTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchTabView.swift; sourceTree = "<group>"; };
+		C692081A0F392F4D274B47CC /* LabPlotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabPlotView.swift; sourceTree = "<group>"; };
+		C7F80139025D2C97B23902CA /* LabTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabTheme.swift; sourceTree = "<group>"; };
+		CAF70944CA4F79CA74BC9DC1 /* LabTimingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabTimingView.swift; sourceTree = "<group>"; };
+		CBF1551F83D03E0F7EA605CE /* LdrLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LdrLab.swift; sourceTree = "<group>"; };
+		CDD87FAF13E9BD9F2800C781 /* SchematicWalkLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchematicWalkLab.swift; sourceTree = "<group>"; };
+		D08DE9EAC9DE637C0EB8926C /* RcFilterLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RcFilterLab.swift; sourceTree = "<group>"; };
+		D2BBB30DB105EDAC9EAFB210 /* ReferenceTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceTabView.swift; sourceTree = "<group>"; };
+		D4B9DF8FA6152E67ED7A9D72 /* WaveformLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformLab.swift; sourceTree = "<group>"; };
+		D4E49700DA7F669D9DB21ACF /* ModulationLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModulationLab.swift; sourceTree = "<group>"; };
+		D9636185D73C1F276217E0ED /* LoopInductanceLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopInductanceLab.swift; sourceTree = "<group>"; };
+		DAF80D86D5058EA79FF15A60 /* LogicLevelLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogicLevelLab.swift; sourceTree = "<group>"; };
+		DD23382AB850B0A80F47585F /* OutputStageLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputStageLab.swift; sourceTree = "<group>"; };
+		DD818D9BE3E3694864137118 /* SymbolVariantsFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolVariantsFigure.swift; sourceTree = "<group>"; };
+		DDB4E7A1FA4F67A486B6A810 /* MultimeterLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultimeterLab.swift; sourceTree = "<group>"; };
+		DF694E5C05C86DC47D495935 /* NativeMathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeMathView.swift; sourceTree = "<group>"; };
+		DFDEB9DA3E2C1F57C01480EC /* ComparatorLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparatorLab.swift; sourceTree = "<group>"; };
+		E15A8A407A6758CC1D3DE5E7 /* PhaseShiftLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseShiftLab.swift; sourceTree = "<group>"; };
+		E577A2B5FEC1EB78A42A2C64 /* SchematicCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchematicCanvas.swift; sourceTree = "<group>"; };
+		E6C93B599992AAC93965B2FF /* WidgetRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRegistry.swift; sourceTree = "<group>"; };
+		E8419F1DE77E4D1D718C3D5E /* Films */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Films; path = Resources/Films; sourceTree = SOURCE_ROOT; };
+		EAE063C11FB6076C417DFF5B /* CircuitMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircuitMath.swift; sourceTree = "<group>"; };
+		EC188C01880D5F5AAFB204EC /* StackupLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StackupLab.swift; sourceTree = "<group>"; };
+		ED7A2652F2CE66C45DEB7408 /* MosfetGateFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MosfetGateFigure.swift; sourceTree = "<group>"; };
+		F0A7D00C5ECAE09C67964BBD /* AdcLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdcLab.swift; sourceTree = "<group>"; };
+		F2DEDA01B204D4C454957453 /* SwitchSidesFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitchSidesFigure.swift; sourceTree = "<group>"; };
+		F3709718AE1B5D4A4FFADDE9 /* BinaryAdderLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinaryAdderLab.swift; sourceTree = "<group>"; };
+		F7407D21A3B8F9008892A731 /* LearnHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnHomeView.swift; sourceTree = "<group>"; };
+		FE5D255CB217860860443405 /* I2cBusFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = I2cBusFigure.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		055C69F41F5CD9D2F871739A /* Analog */ = {
+			isa = PBXGroup;
+			children = (
+				5BCB087534677E3A8711DF1A /* CommonEmitterLab.swift */,
+				DFDEB9DA3E2C1F57C01480EC /* ComparatorLab.swift */,
+				0E6A6D149548E4BFB5F92709 /* FollowerLab.swift */,
+				323A6098E0598CDE3AD270E0 /* GainBandwidthLab.swift */,
+				467D793B923AED9094F37738 /* OpampGainLab.swift */,
+				B4A85DE84BDBB4A40CB00D9A /* SchmittLab.swift */,
+				82707DC81EBFD46D0B110BF4 /* Timer555Inside.swift */,
+				0A89C0E84D475ABBE89C66E3 /* Timer555Lab.swift */,
+			);
+			path = Analog;
+			sourceTree = "<group>";
+		};
+		09FE70833ED4F54FA443F944 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				650378CAED10F75A1729B070 /* DesignFlowLab.swift */,
+				56BEA1B981A3A8CB27461816 /* LoggerBlockDiagram.swift */,
+				D9636185D73C1F276217E0ED /* LoopInductanceLab.swift */,
+				DDB4E7A1FA4F67A486B6A810 /* MultimeterLab.swift */,
+				0033A4217F5FE01337A3EF59 /* PowerBudgetLab.swift */,
+				32EC66B15792CC0FC04BB0D4 /* ReturnPathLab.swift */,
+				8466D796E18D8C1B8E619CE7 /* ScopeLab.swift */,
+				EC188C01880D5F5AAFB204EC /* StackupLab.swift */,
+				973B5E1FB19A22E98893EC5F /* TraceWidthLab.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		23C4A3BD5DC15DE2BAAB90F7 /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				6FA1BF7D4B13974C0780FB88 /* ContentRepository.swift */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		241518AB3D1E61C16F22F5E1 /* LabKit */ = {
+			isa = PBXGroup;
+			children = (
+				A5C6B6BEE6AA116DCFDECA17 /* LabChrome.swift */,
+				C692081A0F392F4D274B47CC /* LabPlotView.swift */,
+				CAF70944CA4F79CA74BC9DC1 /* LabTimingView.swift */,
+				1E4968BAC6734C2387827BE3 /* NativeFilmPlayerView.swift */,
+				DF694E5C05C86DC47D495935 /* NativeMathView.swift */,
+				C5BCC49AE2577C47944E2236 /* NativeQuizView.swift */,
+				0635DFB7F5BFFB64A0D6AA96 /* RichTextView.swift */,
+				E577A2B5FEC1EB78A42A2C64 /* SchematicCanvas.swift */,
+			);
+			path = LabKit;
+			sourceTree = "<group>";
+		};
+		2C4903F48C70518AC235478C /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				E6C93B599992AAC93965B2FF /* WidgetRegistry.swift */,
+				7579729122F60EDD33BE9D69 /* ACSignals */,
+				055C69F41F5CD9D2F871739A /* Analog */,
+				DC2BCF5B1155B6F5471D0C01 /* Basics */,
+				DF8B15CB91D64E35A22D5A9F /* Components */,
+				09FE70833ED4F54FA443F944 /* Design */,
+				2F1ACFA626BE9A3B8B627C6C /* Digital */,
+				CD33632D2D36154DD5A6702E /* MCU */,
+				4E1C5C15EC43BA067BE925A9 /* Power */,
+				EFBCB60A761DAFE052DD8120 /* RF */,
+				3A7A786EC773627D51B9AC3C /* Schematics */,
+				D03C6FD95DA2DFFD2E46F898 /* Semiconductors */,
+				77633DE03BD29107CDA34EFA /* Sensors */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		2E97F02B83FA820F002F4AB6 /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				EAE063C11FB6076C417DFF5B /* CircuitMath.swift */,
+				C5F3295E236BF0D291624753 /* SIFormat.swift */,
+			);
+			path = Math;
+			sourceTree = "<group>";
+		};
+		2F1ACFA626BE9A3B8B627C6C /* Digital */ = {
+			isa = PBXGroup;
+			children = (
+				F0A7D00C5ECAE09C67964BBD /* AdcLab.swift */,
+				F3709718AE1B5D4A4FFADDE9 /* BinaryAdderLab.swift */,
+				855DAE5B7A1E142A34584744 /* CounterShiftLab.swift */,
+				4A28F27B853C1C44E3F47B1F /* DFlipFlopLab.swift */,
+				613C703C147E9CCB84DAD611 /* LogicGateLab.swift */,
+				DAF80D86D5058EA79FF15A60 /* LogicLevelLab.swift */,
+				150A83075CEE67602F01EE89 /* PwmLab.swift */,
+				983A30FE748ED5667D096822 /* SevenSegLab.swift */,
+			);
+			path = Digital;
+			sourceTree = "<group>";
+		};
+		30ECC5ED30B8242A7F6B3302 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				8AE4E39C79A6E53639EC002A /* AppStores.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		3A7A786EC773627D51B9AC3C /* Schematics */ = {
+			isa = PBXGroup;
+			children = (
+				C0251507CCF555F2CF014E70 /* BlockExplorerLab.swift */,
+				6FCFC12585E3F62FADB6427D /* DatasheetCheckLab.swift */,
+				9F83B87C7EE0F636B9976176 /* DecouplingLab.swift */,
+				76A96D749D7983CA77C96C57 /* DeratingFigure.swift */,
+				07117CB2DCB4E3EBB5B3ADCA /* NetLabelFigure.swift */,
+				6CEEB6ED81D197BA5552E38B /* PowerGroundFigure.swift */,
+				AB53331F8127E55C302FC39C /* SchematicsKit.swift */,
+				CDD87FAF13E9BD9F2800C781 /* SchematicWalkLab.swift */,
+				5B81FE6F58242654BE9C6C0A /* SymbolQuizLab.swift */,
+				A9E56E927D15A45A179E15BE /* SymbolStylesFigure.swift */,
+				DD818D9BE3E3694864137118 /* SymbolVariantsFigure.swift */,
+			);
+			path = Schematics;
+			sourceTree = "<group>";
+		};
+		3AA3BD2044362912813AB959 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F8FE1AE6E198E33A997A7A96 /* Core */,
+				ED44652C9050650B12425803 /* Features */,
+				241518AB3D1E61C16F22F5E1 /* LabKit */,
+				2C4903F48C70518AC235478C /* Widgets */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		41EC4B26A2C5843F877EA8E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				17AB110377F88C4C27982B25 /* OhmworkiOS.app */,
+				87DB7C0D3BC009C5FE3C99BE /* OhmworkiOSTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4E1C5C15EC43BA067BE925A9 /* Power */ = {
+			isa = PBXGroup;
+			children = (
+				B7F04325A64C3304A3AB0299 /* BatteryLab.swift */,
+				28A6B0004D0C8D9458F7EA35 /* BatteryModel.swift */,
+				15355DADD8F9BD09421F3236 /* BuckBoostLab.swift */,
+				3857EEE8ED64295F8C7F4809 /* ChargeLab.swift */,
+				4C3974A54267A214B0F93602 /* LdoLab.swift */,
+				6307DD2BDD62C7D7AE5357B7 /* RectifierLab.swift */,
+			);
+			path = Power;
+			sourceTree = "<group>";
+		};
+		68397EF12B7CE935C7732567 /* Reference */ = {
+			isa = PBXGroup;
+			children = (
+				D2BBB30DB105EDAC9EAFB210 /* ReferenceTabView.swift */,
+			);
+			path = Reference;
+			sourceTree = "<group>";
+		};
+		7579729122F60EDD33BE9D69 /* ACSignals */ = {
+			isa = PBXGroup;
+			children = (
+				9FC3E92BD20FA0877097F6D8 /* DecibelLab.swift */,
+				A56F4E879747EC470F16F9D5 /* FourierLab.swift */,
+				0574F8AC32F093EB05C937FB /* ImpedancePhaseLab.swift */,
+				E15A8A407A6758CC1D3DE5E7 /* PhaseShiftLab.swift */,
+				D08DE9EAC9DE637C0EB8926C /* RcFilterLab.swift */,
+				9EA19164621AE96A3CE2F8F2 /* ReactanceLab.swift */,
+				BC46090DA339360A9916D9E4 /* ResonanceLab.swift */,
+				BF368D164A42FCB7BD8BDF97 /* RingingLab.swift */,
+				D4B9DF8FA6152E67ED7A9D72 /* WaveformLab.swift */,
+			);
+			path = ACSignals;
+			sourceTree = "<group>";
+		};
+		77633DE03BD29107CDA34EFA /* Sensors */ = {
+			isa = PBXGroup;
+			children = (
+				870EBCFE253B00C73A14A262 /* AveragingLab.swift */,
+				197CE887950CC19850F7D741 /* EncoderLab.swift */,
+				CBF1551F83D03E0F7EA605CE /* LdrLab.swift */,
+				2181ED139DD7009706D1E2EB /* NtcLab.swift */,
+				78C0D94C2E8404524C2056F1 /* SensorChainLab.swift */,
+				8C6A6022B5F66305C96CA326 /* SensorNoise.swift */,
+				A00B9CC5BCFA8D4E145A711D /* TiltLab.swift */,
+				66FF5BB409537F66EB9FE613 /* UltrasonicLab.swift */,
+				B997D7BBEB84C44D2FC267C6 /* WheatstoneLab.swift */,
+			);
+			path = Sensors;
+			sourceTree = "<group>";
+		};
+		7CDE334928F64AFDF45FCCAE = {
+			isa = PBXGroup;
+			children = (
+				FAC6561791BB7E3FC243B519 /* Resources */,
+				3AA3BD2044362912813AB959 /* Sources */,
+				BA20F5CABC2021FBC7E48B49 /* Tests */,
+				41EC4B26A2C5843F877EA8E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96266907D3D4F59C6773E736 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				C7F80139025D2C97B23902CA /* LabTheme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		9B95E765D343A187084F77E8 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C4C7056ED7CEC2F36845B3A1 /* AppRouter.swift */,
+				349208BCC81CF5AE75205798 /* MainTabView.swift */,
+				1014BEAD39F2467C922D57FC /* OhmworkApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C7C4A951EBCFAA3FA447293 /* Learn */ = {
+			isa = PBXGroup;
+			children = (
+				55FF19B5E426596C72AB75E4 /* ChapterDetailView.swift */,
+				F7407D21A3B8F9008892A731 /* LearnHomeView.swift */,
+				A38F4746B53D6CA4C73EDAE5 /* LessonDetailView.swift */,
+			);
+			path = Learn;
+			sourceTree = "<group>";
+		};
+		AB9B4EE0F1FF98F49FABC2AF /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				C681489719C262057E6D69D3 /* SearchTabView.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		BA20F5CABC2021FBC7E48B49 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				2F71D149D51855711FD4276C /* CoreTests.swift */,
+				5B33C07AE5AA22881F0C86DA /* IntegrityTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		BB3330ACE654848BEE8C7C50 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				0F4C56D774114114FA6FD87B /* ToolsListView.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		C03B16410545C2E42110FC63 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				664B47E461A16B85F8369320 /* SettingsSheetView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CD33632D2D36154DD5A6702E /* MCU */ = {
+			isa = PBXGroup;
+			children = (
+				8FBF37F3AE33C942FF7B289A /* DebounceLab.swift */,
+				902727EEE3FF120297D9232C /* DifferentialLab.swift */,
+				FE5D255CB217860860443405 /* I2cBusFigure.swift */,
+				4C6F7AF1F92F7078A4402543 /* I2cFrameLab.swift */,
+				9DB675E2C2B9561C248091DB /* I2cPullupLab.swift */,
+				649113E6CA781307D04D8253 /* McuShared.swift */,
+				DD23382AB850B0A80F47585F /* OutputStageLab.swift */,
+				4BA5B66CD157063BFB35FE5D /* PullResistorLab.swift */,
+				1375DB68988317ADC6744AF2 /* SpiBusFigure.swift */,
+				ACBFF07761F13913E9CF47E4 /* SpiLab.swift */,
+				1F33B57E70E2CB7630A3C609 /* UartFrameLab.swift */,
+				2AA38923A77165388628E9D8 /* UartWiringFigure.swift */,
+			);
+			path = MCU;
+			sourceTree = "<group>";
+		};
+		D03C6FD95DA2DFFD2E46F898 /* Semiconductors */ = {
+			isa = PBXGroup;
+			children = (
+				3046B0E75DAEDEB5A46ECBA3 /* BjtSwitchLab.swift */,
+				B7C71E32EB34178C18D6905F /* DiodeCurveLab.swift */,
+				81039DEF9FAAAA66E24B239D /* LedResistorLab.swift */,
+				ED7A2652F2CE66C45DEB7408 /* MosfetGateFigure.swift */,
+				12353967B25403F33C972F4D /* MosfetSwitchLab.swift */,
+				F2DEDA01B204D4C454957453 /* SwitchSidesFigure.swift */,
+				7A206FC9FCED09AA956D812D /* ZenerLab.swift */,
+			);
+			path = Semiconductors;
+			sourceTree = "<group>";
+		};
+		DC2BCF5B1155B6F5471D0C01 /* Basics */ = {
+			isa = PBXGroup;
+			children = (
+				9813EF599E6EC006AE94F0A1 /* BatteryLifeLab.swift */,
+				59443AFF658BB3BA634B8547 /* KclNodeLab.swift */,
+				1D08D776F666B9B33AECECD5 /* OhmsLawLab.swift */,
+				A2B334596D5789D8929E601B /* PowerLab.swift */,
+				1A589B2930A8348BF1220984 /* SeriesParallelLab.swift */,
+				18139CFDAF9DC60745603E36 /* VoltageDividerLab.swift */,
+				889B469C90C62906EA2F4CAA /* WaterCircuitLab.swift */,
+			);
+			path = Basics;
+			sourceTree = "<group>";
+		};
+		DF8B15CB91D64E35A22D5A9F /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3D0C189EF7C07A71E533C88F /* ColorCodeLab.swift */,
+				A2E6254E9A3C06C65986E29D /* FuseLab.swift */,
+				519891DF6CCFBFAFDCDF62A8 /* InductorKickLab.swift */,
+				29DBF631AEFE15338D96442F /* RcChargeLab.swift */,
+				80BF304555519A76D0DDF563 /* RelayDriverFigure.swift */,
+				534FC0B7B1086DD5767C877B /* RelayLab.swift */,
+				5642A0FE6152AC83A9FD80FE /* SmdCodeLab.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		ECAB38308886A6210BF0E2FF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				785F87F178B4BAA44AA25A91 /* CurriculumModels.swift */,
+				342B0AC2FBD5C4A95646928A /* ReferenceModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		ED44652C9050650B12425803 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				9B95E765D343A187084F77E8 /* App */,
+				9C7C4A951EBCFAA3FA447293 /* Learn */,
+				68397EF12B7CE935C7732567 /* Reference */,
+				AB9B4EE0F1FF98F49FABC2AF /* Search */,
+				C03B16410545C2E42110FC63 /* Settings */,
+				BB3330ACE654848BEE8C7C50 /* Tools */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		EFBCB60A761DAFE052DD8120 /* RF */ = {
+			isa = PBXGroup;
+			children = (
+				AAFE33AC71E43D35AAD8BA66 /* AntennaLengthLab.swift */,
+				A73963F10FC585E2DC5BBD28 /* ConstellationLab.swift */,
+				AC5FE98B62E38CD826626551 /* DipolePatternLab.swift */,
+				7A79AED6D27851F04ACA6DB4 /* LinkBudgetLab.swift */,
+				D4E49700DA7F669D9DB21ACF /* ModulationLab.swift */,
+				8BD310EF40D35806B22F1C3F /* ReflectionLab.swift */,
+				29CAEF5EFE0DE6C1A76A8C69 /* RfKit.swift */,
+				A6433445FA82EE33E307F628 /* WavelengthLab.swift */,
+			);
+			path = RF;
+			sourceTree = "<group>";
+		};
+		F8FE1AE6E198E33A997A7A96 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				23C4A3BD5DC15DE2BAAB90F7 /* Content */,
+				96266907D3D4F59C6773E736 /* DesignSystem */,
+				2E97F02B83FA820F002F4AB6 /* Math */,
+				ECAB38308886A6210BF0E2FF /* Models */,
+				30ECC5ED30B8242A7F6B3302 /* Storage */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		FAC6561791BB7E3FC243B519 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				66BD15EDCA692ACDE388983E /* Assets.xcassets */,
+				0C6D3266408A94873BBEE7A6 /* Data */,
+				E8419F1DE77E4D1D718C3D5E /* Films */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		67169D3590998CFCF6471E0D /* OhmworkiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7CFCA332ABEB70E9261031B /* Build configuration list for PBXNativeTarget "OhmworkiOS" */;
+			buildPhases = (
+				EE0F5D9A3558D8C9DAAF4DE6 /* Sources */,
+				765128D8E627553B13C3F283 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OhmworkiOS;
+			packageProductDependencies = (
+			);
+			productName = OhmworkiOS;
+			productReference = 17AB110377F88C4C27982B25 /* OhmworkiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6790E03E44E3EAA4B35063B /* OhmworkiOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D8E61B8DAD0E6503DAF0FA2 /* Build configuration list for PBXNativeTarget "OhmworkiOSTests" */;
+			buildPhases = (
+				3C647A7F88338D816A329A0A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B53F0181C3785558A17CCAAD /* PBXTargetDependency */,
+			);
+			name = OhmworkiOSTests;
+			packageProductDependencies = (
+			);
+			productName = OhmworkiOSTests;
+			productReference = 87DB7C0D3BC009C5FE3C99BE /* OhmworkiOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B9AB1B892B850C9E4305FB82 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					67169D3590998CFCF6471E0D = {
+						ProvisioningStyle = Automatic;
+					};
+					F6790E03E44E3EAA4B35063B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E2306E4BF9D48F4A955F3360 /* Build configuration list for PBXProject "OhmworkiOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7CDE334928F64AFDF45FCCAE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				67169D3590998CFCF6471E0D /* OhmworkiOS */,
+				F6790E03E44E3EAA4B35063B /* OhmworkiOSTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		765128D8E627553B13C3F283 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F29BD4B1B8E131DE1DA453C /* Assets.xcassets in Resources */,
+				67959D62B71A9350FB225260 /* Data in Resources */,
+				1FFD01727930E79B67C76D12 /* Films in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C647A7F88338D816A329A0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD9F500FDFDF1F051A1FECCB /* CoreTests.swift in Sources */,
+				4D564FAF39128603346F2430 /* IntegrityTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0F5D9A3558D8C9DAAF4DE6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFA9B193131EC78234F83A28 /* AdcLab.swift in Sources */,
+				0C8A185224D8D96479067173 /* AntennaLengthLab.swift in Sources */,
+				E566971EBC36C2EC2649897A /* AppRouter.swift in Sources */,
+				371B71A2027795E7337A7F56 /* AppStores.swift in Sources */,
+				077976D8363BE711D1E7B98C /* AveragingLab.swift in Sources */,
+				1CD2A43E44BD4AAB58D3B01D /* BatteryLab.swift in Sources */,
+				D7E38447794DF2333B8A0515 /* BatteryLifeLab.swift in Sources */,
+				4DDBEEE2B999CF42EDBC2D95 /* BatteryModel.swift in Sources */,
+				84606D05490904110FE01C3E /* BinaryAdderLab.swift in Sources */,
+				EA644B7331B5E391894FB824 /* BjtSwitchLab.swift in Sources */,
+				CB470E055AE8F67C849E1611 /* BlockExplorerLab.swift in Sources */,
+				AD96CAF4ED2FAFA798E90A6B /* BuckBoostLab.swift in Sources */,
+				421C8D6F9A9313C2CD3335AE /* ChapterDetailView.swift in Sources */,
+				DD5E9BEC9FBEBC02AF5DE7DA /* ChargeLab.swift in Sources */,
+				F6F0671D135A5BC7F03FE07A /* CircuitMath.swift in Sources */,
+				5A3704098763CB2DDC84E02B /* ColorCodeLab.swift in Sources */,
+				E891F35C872E9649A4ABB317 /* CommonEmitterLab.swift in Sources */,
+				63295F1E45CC61F9599756FB /* ComparatorLab.swift in Sources */,
+				D70E0203D6AA7B6C639F7699 /* ConstellationLab.swift in Sources */,
+				4231EE19C1A8715C35115063 /* ContentRepository.swift in Sources */,
+				F7297A15FAC0150C69621FEB /* CounterShiftLab.swift in Sources */,
+				643FE47A0D54B60040B6C647 /* CurriculumModels.swift in Sources */,
+				79AA07FF2992D5E9E9716B13 /* DFlipFlopLab.swift in Sources */,
+				63831BC86A8A5A0CD30FD047 /* DatasheetCheckLab.swift in Sources */,
+				1C9F8C716A44201B067A9861 /* DebounceLab.swift in Sources */,
+				694E705864FD7F3775629163 /* DecibelLab.swift in Sources */,
+				12C7BB76DF0423CBC427889D /* DecouplingLab.swift in Sources */,
+				F223195683C2E56DF56B8AF4 /* DeratingFigure.swift in Sources */,
+				C305A1CE9E4AE35BA6B8A3E9 /* DesignFlowLab.swift in Sources */,
+				C7D8833787FFFCFAFC5DF946 /* DifferentialLab.swift in Sources */,
+				048A12B8AD199C56BAD2B1B8 /* DiodeCurveLab.swift in Sources */,
+				3BDE0FD09722F5192E81944B /* DipolePatternLab.swift in Sources */,
+				B124DFB2F39879FE89D059D4 /* EncoderLab.swift in Sources */,
+				A656E51754065C91B25F0FBC /* FollowerLab.swift in Sources */,
+				F90589ECF22321B174546F7F /* FourierLab.swift in Sources */,
+				AC10AA4DBA14F96997168294 /* FuseLab.swift in Sources */,
+				7B4C8AA8786135C3AACF9A0D /* GainBandwidthLab.swift in Sources */,
+				AFBE91B24D54C263A673E9E8 /* I2cBusFigure.swift in Sources */,
+				225E9C61F812062164ED8E66 /* I2cFrameLab.swift in Sources */,
+				85AE22C53D3AC81C5F880686 /* I2cPullupLab.swift in Sources */,
+				11CF153B3D973E25B02F71D9 /* ImpedancePhaseLab.swift in Sources */,
+				6C111646F1525B136A25B171 /* InductorKickLab.swift in Sources */,
+				5503B8538C96B1796F502191 /* KclNodeLab.swift in Sources */,
+				9ECB62903F20B1B65241E98A /* LabChrome.swift in Sources */,
+				D182ABD9A2D3662AA4CC75E4 /* LabPlotView.swift in Sources */,
+				E3F27B84DB83299422679B2A /* LabTheme.swift in Sources */,
+				8B9A8DF3C0B19422383BDD68 /* LabTimingView.swift in Sources */,
+				9AA4DC51411E7907D8934407 /* LdoLab.swift in Sources */,
+				E873D5BDFA97EB767811C255 /* LdrLab.swift in Sources */,
+				6139EA440A37CA621818B268 /* LearnHomeView.swift in Sources */,
+				760FB52706FAE9186223003E /* LedResistorLab.swift in Sources */,
+				A5B52DE9AA74647351EAF6E2 /* LessonDetailView.swift in Sources */,
+				19990818C14EA34DB4D72547 /* LinkBudgetLab.swift in Sources */,
+				503267AD0AC3DE64C7F681B5 /* LoggerBlockDiagram.swift in Sources */,
+				0DC497C431CCBFA8D5567156 /* LogicGateLab.swift in Sources */,
+				521CC33B29CD6E60E81310C8 /* LogicLevelLab.swift in Sources */,
+				4DAFD6669131BAB34E2FBCB0 /* LoopInductanceLab.swift in Sources */,
+				0234515061ED1C57041A6A16 /* MainTabView.swift in Sources */,
+				C7EA12A06A34D99CA673556E /* McuShared.swift in Sources */,
+				4F1B88E4F628758F233E8B6C /* ModulationLab.swift in Sources */,
+				F8D76020562B22F0ABC391F3 /* MosfetGateFigure.swift in Sources */,
+				D2ECAAABA7DA50E84995E541 /* MosfetSwitchLab.swift in Sources */,
+				555DC26A7A5B01176A000D65 /* MultimeterLab.swift in Sources */,
+				9429675EF1E05ACC3A20D101 /* NativeFilmPlayerView.swift in Sources */,
+				9120C7C1530A7D11137154C6 /* NativeMathView.swift in Sources */,
+				7E0D9B5DFDD30164DD380E99 /* NativeQuizView.swift in Sources */,
+				7242AA376F91AADA9AD432EC /* NetLabelFigure.swift in Sources */,
+				3D8208D009CCC14FB35197BC /* NtcLab.swift in Sources */,
+				DC31FFFAA9C25726147FD4BA /* OhmsLawLab.swift in Sources */,
+				9714F322D402EC0EEFD10116 /* OhmworkApp.swift in Sources */,
+				1D2B9611998201EF6CE5B163 /* OpampGainLab.swift in Sources */,
+				A4F2F243E5CCEC4E27126000 /* OutputStageLab.swift in Sources */,
+				B2AC67A274FB6211C39CC669 /* PhaseShiftLab.swift in Sources */,
+				94816C66F4E888BC079D2FC6 /* PowerBudgetLab.swift in Sources */,
+				29E92C5E1F5FCEFAC7162635 /* PowerGroundFigure.swift in Sources */,
+				7EAB6CC2F4D8F3C1C1936B03 /* PowerLab.swift in Sources */,
+				D0DCCCA63805E29C844B6445 /* PullResistorLab.swift in Sources */,
+				765D89C8F3AB060700A5ABD4 /* PwmLab.swift in Sources */,
+				88D1CE1CE332995C3E691B06 /* RcChargeLab.swift in Sources */,
+				F074E735B7B337C1D8AA863D /* RcFilterLab.swift in Sources */,
+				F2B018D821F3F2F4AF39B455 /* ReactanceLab.swift in Sources */,
+				6DCAAEC96080163D72875F48 /* RectifierLab.swift in Sources */,
+				A14C828B96A6167B796F7DE6 /* ReferenceModels.swift in Sources */,
+				27991229376FDDB16D45518E /* ReferenceTabView.swift in Sources */,
+				CB74EF78DEA959ECC3D79623 /* ReflectionLab.swift in Sources */,
+				3587364FA7A593D16C3958AF /* RelayDriverFigure.swift in Sources */,
+				E774101883CEB7521E45034B /* RelayLab.swift in Sources */,
+				0B6A5FA247303B6D8FB0D609 /* ResonanceLab.swift in Sources */,
+				BFE9DBD20F7860A28C2852C2 /* ReturnPathLab.swift in Sources */,
+				656710FCE0A545F128D069F4 /* RfKit.swift in Sources */,
+				954032F60769AD89095A140B /* RichTextView.swift in Sources */,
+				EDEAFAFC1CDDAB485ACE0FD5 /* RingingLab.swift in Sources */,
+				12AAF1EC286E5FBF72F71FFF /* SIFormat.swift in Sources */,
+				98BBD716425BD92405C01A09 /* SchematicCanvas.swift in Sources */,
+				0DBF90FE2D25D02A109B6583 /* SchematicWalkLab.swift in Sources */,
+				6EEEFDA4DD41E8D22E3B3441 /* SchematicsKit.swift in Sources */,
+				2D4C13B606336F1B3BF52DD6 /* SchmittLab.swift in Sources */,
+				AA4E561430B53AC7BE09C9E9 /* ScopeLab.swift in Sources */,
+				BC810551782D537F318BD8FD /* SearchTabView.swift in Sources */,
+				8BC6857C79DB7E30309E0E01 /* SensorChainLab.swift in Sources */,
+				E0A072DC2FE1EE05FE2984AF /* SensorNoise.swift in Sources */,
+				2CDC80BB70DC374350F722EA /* SeriesParallelLab.swift in Sources */,
+				6F6F2073D4FB253182DCA94A /* SettingsSheetView.swift in Sources */,
+				A840E4D0E57AAE532EBB3FE1 /* SevenSegLab.swift in Sources */,
+				DD3DC5442FE411E64DE5AABA /* SmdCodeLab.swift in Sources */,
+				3B0930DB07857D27981BE93D /* SpiBusFigure.swift in Sources */,
+				AA3476871E129B2A64B8FC8C /* SpiLab.swift in Sources */,
+				6F5F502879DADA810C541860 /* StackupLab.swift in Sources */,
+				BCE60519AA1DB65085F138CA /* SwitchSidesFigure.swift in Sources */,
+				CF28C137CD8D55E08D9D7BA5 /* SymbolQuizLab.swift in Sources */,
+				4EC4FF620A52E68963A83E46 /* SymbolStylesFigure.swift in Sources */,
+				2326C6CDD93B0FDEE2CD0FC3 /* SymbolVariantsFigure.swift in Sources */,
+				166EF4EC2EA855E32E83AA1A /* TiltLab.swift in Sources */,
+				78C81C5B2F2C27810BFC4ADF /* Timer555Inside.swift in Sources */,
+				856E94F9506D21DF3EBCF19B /* Timer555Lab.swift in Sources */,
+				2235C437744A64D1EAC43968 /* ToolsListView.swift in Sources */,
+				0CE2BEDF568526916AAFCA10 /* TraceWidthLab.swift in Sources */,
+				02FE53B33741A40A2C5DA482 /* UartFrameLab.swift in Sources */,
+				4098AF3BC177AC693F0E9406 /* UartWiringFigure.swift in Sources */,
+				B45E9A34C388C42BF42DC369 /* UltrasonicLab.swift in Sources */,
+				8F48D5E02FBF5F27668E27AC /* VoltageDividerLab.swift in Sources */,
+				72A7A65C2581F99D503D591F /* WaterCircuitLab.swift in Sources */,
+				F63B559694A6F7511444E18E /* WaveformLab.swift in Sources */,
+				8043450199E64370405DF991 /* WavelengthLab.swift in Sources */,
+				ED4655E4D2F538901E3F14E7 /* WheatstoneLab.swift in Sources */,
+				61462B2ABBC50B8E6F68802B /* WidgetRegistry.swift in Sources */,
+				F259A0D87E24C5DECE6245C8 /* ZenerLab.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B53F0181C3785558A17CCAAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 67169D3590998CFCF6471E0D /* OhmworkiOS */;
+			targetProxy = DBF33A1FB38C8CF6FC52A94D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0EBB1C7FC0588FB034B65388 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = Ohmwork;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ohmwork.ios;
+				PRODUCT_NAME = Ohmwork;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		110BE4D88870B9CBE915AB42 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6CF5113DDF5E9CE0409813C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ohmwork.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ohmwork.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ohmwork";
+			};
+			name = Release;
+		};
+		8EBA70661C2C9D596B87BAD5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = Ohmwork;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ohmwork.ios;
+				PRODUCT_NAME = Ohmwork;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		92B27424DDD2523C37DAC19F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ohmwork.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ohmwork.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ohmwork";
+			};
+			name = Debug;
+		};
+		A6F69BCD1C41DF65D9C7C649 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9D8E61B8DAD0E6503DAF0FA2 /* Build configuration list for PBXNativeTarget "OhmworkiOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92B27424DDD2523C37DAC19F /* Debug */,
+				6CF5113DDF5E9CE0409813C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7CFCA332ABEB70E9261031B /* Build configuration list for PBXNativeTarget "OhmworkiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EBA70661C2C9D596B87BAD5 /* Debug */,
+				0EBB1C7FC0588FB034B65388 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E2306E4BF9D48F4A955F3360 /* Build configuration list for PBXProject "OhmworkiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6F69BCD1C41DF65D9C7C649 /* Debug */,
+				110BE4D88870B9CBE915AB42 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B9AB1B892B850C9E4305FB82 /* Project object */;
+}

@@ -1,0 +1,568 @@
+{
+  "entries": [
+    {
+      "term": "电压",
+      "en": "Voltage",
+      "text": "两点之间的电位差，推动电荷流动的「压力」。单位伏特（V）。",
+      "lesson": "basics/voltage-current-resistance"
+    },
+    {
+      "term": "电流",
+      "en": "Current",
+      "text": "电荷流动的快慢，每秒流过多少电荷。单位安培（A）。",
+      "lesson": "basics/voltage-current-resistance"
+    },
+    {
+      "term": "电阻",
+      "en": "Resistance",
+      "text": "材料对电流的阻碍程度。单位欧姆（Ω）。也指电阻器这种元件。",
+      "lesson": "basics/voltage-current-resistance"
+    },
+    {
+      "term": "欧姆定律",
+      "en": "Ohm's law",
+      "text": "流过电阻的电流等于两端电压除以阻值：I = V / R。",
+      "lesson": "basics/ohms-law"
+    },
+    {
+      "term": "压降",
+      "en": "Voltage drop",
+      "text": "电流流过元件时，元件两端出现的电压。电阻上的压降是 I × R。",
+      "lesson": "basics/ohms-law"
+    },
+    {
+      "term": "功率",
+      "en": "Power",
+      "text": "每秒转换的能量，P = V × I。单位瓦特（W）。元件发热的多少由它决定。",
+      "lesson": "basics/power-energy"
+    },
+    {
+      "term": "串联",
+      "en": "Series",
+      "text": "元件首尾相接，流过同一个电流，总电阻相加。",
+      "lesson": "basics/series-parallel"
+    },
+    {
+      "term": "并联",
+      "en": "Parallel",
+      "text": "元件两端分别接在一起，承受同一个电压，电流分流。",
+      "lesson": "basics/series-parallel"
+    },
+    {
+      "term": "分压器",
+      "en": "Voltage divider",
+      "text": "两只串联电阻，从中间取出按阻值比例缩小的电压。",
+      "lesson": "basics/voltage-divider"
+    },
+    {
+      "term": "KCL",
+      "en": "Kirchhoff's current law",
+      "text": "基尔霍夫电流定律：流进一个节点的电流之和等于流出的电流之和。",
+      "lesson": "basics/voltage-divider"
+    },
+    {
+      "term": "KVL",
+      "en": "Kirchhoff's voltage law",
+      "text": "基尔霍夫电压定律：沿任意闭合回路走一圈，电压升降的总和为零。",
+      "lesson": "basics/voltage-divider"
+    },
+    {
+      "term": "地",
+      "en": "Ground, GND",
+      "text": "电路里约定为 0 V 的参考点，其他电压都是相对它说的。不一定接大地。",
+      "lesson": "schematics/reading-schematics"
+    },
+    {
+      "term": "电容",
+      "en": "Capacitance",
+      "text": "储存电荷的能力，单位法拉（F）。电容两端的电压不能突变。",
+      "lesson": "components/capacitors"
+    },
+    {
+      "term": "时间常数",
+      "en": "Time constant, τ",
+      "text": "RC 电路里 τ = R × C。经过 1 个 τ 充到 63%，约 5 个 τ 充满。",
+      "lesson": "components/capacitors"
+    },
+    {
+      "term": "去耦电容",
+      "en": "Decoupling capacitor",
+      "text": "紧贴芯片电源引脚的小电容，就近提供瞬间电流、滤掉电源上的噪声。常用 100 nF。",
+      "lesson": "components/capacitors"
+    },
+    {
+      "term": "ESR",
+      "en": "Equivalent series resistance",
+      "text": "等效串联电阻：真实电容内部串着的一点电阻，影响滤波效果和发热。",
+      "lesson": "components/capacitors"
+    },
+    {
+      "term": "电感",
+      "en": "Inductance",
+      "text": "阻碍电流变化的能力，单位亨利（H）。流过电感的电流不能突变。",
+      "lesson": "components/inductors"
+    },
+    {
+      "term": "续流二极管",
+      "en": "Flyback diode",
+      "text": "反向并在线圈两端的二极管，开关断开时给电感电流一条路，保护开关管。",
+      "lesson": "components/inductors"
+    },
+    {
+      "term": "有效值",
+      "en": "RMS",
+      "text": "交流电在发热效果上等效的直流值。正弦波的有效值是峰值的 0.707 倍。",
+      "lesson": "ac-signals/waveforms"
+    },
+    {
+      "term": "占空比",
+      "en": "Duty cycle",
+      "text": "一个周期里高电平所占的时间比例。",
+      "lesson": "digital/pwm"
+    },
+    {
+      "term": "阻抗",
+      "en": "Impedance",
+      "text": "交流电路里对电流的总阻碍，包含电阻和电抗，随频率变化。单位欧姆。",
+      "lesson": "ac-signals/impedance"
+    },
+    {
+      "term": "容抗",
+      "en": "Capacitive reactance",
+      "text": "电容对交流的阻碍，Xc = 1 / (2πfC)。频率越高容抗越小。",
+      "lesson": "ac-signals/impedance"
+    },
+    {
+      "term": "感抗",
+      "en": "Inductive reactance",
+      "text": "电感对交流的阻碍，XL = 2πfL。频率越高感抗越大。",
+      "lesson": "ac-signals/impedance"
+    },
+    {
+      "term": "截止频率",
+      "en": "Cutoff frequency",
+      "text": "滤波器输出降到 −3 dB（约 70.7%）时的频率。RC 滤波器是 1 / (2πRC)。",
+      "lesson": "ac-signals/rc-filters"
+    },
+    {
+      "term": "波特图",
+      "en": "Bode plot",
+      "text": "用对数频率轴画出的增益和相位曲线，一眼看出电路对各频率的响应。",
+      "lesson": "ac-signals/rc-filters"
+    },
+    {
+      "term": "谐振",
+      "en": "Resonance",
+      "text": "电感和电容的电抗在某个频率上互相抵消，电路响应出现尖峰。",
+      "lesson": "ac-signals/resonance"
+    },
+    {
+      "term": "Q 值",
+      "en": "Quality factor",
+      "text": "品质因数：谐振峰有多尖。Q 越高选频越好，带宽越窄。",
+      "lesson": "ac-signals/resonance"
+    },
+    {
+      "term": "分贝",
+      "en": "Decibel, dB",
+      "text": "用对数表示的比值。功率比用 10·log，电压比用 20·log。3 dB 约为功率的 2 倍。",
+      "lesson": "ac-signals/spectrum"
+    },
+    {
+      "term": "谐波",
+      "en": "Harmonic",
+      "text": "频率是基波整数倍的正弦成分。方波由基波和一串奇次谐波叠加而成。",
+      "lesson": "ac-signals/spectrum"
+    },
+    {
+      "term": "二极管",
+      "en": "Diode",
+      "text": "只让电流单向通过的器件。硅二极管导通压降约 0.7 V。",
+      "lesson": "semiconductors/diodes"
+    },
+    {
+      "term": "正向压降",
+      "en": "Forward voltage, Vf",
+      "text": "二极管或 LED 导通时两端的电压。硅管约 0.7 V，红色 LED 约 2 V，蓝白 LED 约 3 V。",
+      "lesson": "semiconductors/diodes"
+    },
+    {
+      "term": "肖特基二极管",
+      "en": "Schottky diode",
+      "text": "压降低（0.2–0.4 V）、开关快的二极管，常用于电源和防反接。",
+      "lesson": "semiconductors/diodes"
+    },
+    {
+      "term": "稳压二极管",
+      "en": "Zener diode",
+      "text": "工作在反向击穿区，两端电压基本恒定，用作简单的稳压或钳位。",
+      "lesson": "semiconductors/leds-zeners"
+    },
+    {
+      "term": "三极管",
+      "en": "BJT",
+      "text": "双极结型晶体管：用基极的小电流控制集电极的大电流。分 NPN 和 PNP。",
+      "lesson": "semiconductors/bjt"
+    },
+    {
+      "term": "β",
+      "en": "hFE, current gain",
+      "text": "三极管的电流放大倍数：集电极电流与基极电流之比，通常几十到几百。",
+      "lesson": "semiconductors/bjt"
+    },
+    {
+      "term": "饱和",
+      "en": "Saturation",
+      "text": "三极管完全导通的状态，集电极与发射极之间只剩约 0.2 V，用作开关时就工作在这里。",
+      "lesson": "semiconductors/bjt"
+    },
+    {
+      "term": "MOSFET",
+      "en": "Metal-oxide-semiconductor FET",
+      "text": "用栅极电压控制导通的场效应管，栅极几乎不取电流。分 N 沟道和 P 沟道。",
+      "lesson": "semiconductors/mosfet"
+    },
+    {
+      "term": "阈值电压",
+      "en": "Vgs(th)",
+      "text": "MOSFET 刚开始导通所需的栅源电压。要完全导通，Vgs 得明显高于它。",
+      "lesson": "semiconductors/mosfet"
+    },
+    {
+      "term": "导通电阻",
+      "en": "Rds(on)",
+      "text": "MOSFET 完全导通时漏源之间的电阻，越小发热越少。",
+      "lesson": "semiconductors/mosfet"
+    },
+    {
+      "term": "运放",
+      "en": "Op-amp",
+      "text": "运算放大器：增益极高的差分放大器，配上负反馈就得到精确可控的放大电路。",
+      "lesson": "analog/opamp-basics"
+    },
+    {
+      "term": "虚短",
+      "en": "Virtual short",
+      "text": "负反馈下，运放两个输入端的电压几乎相等。",
+      "lesson": "analog/opamp-basics"
+    },
+    {
+      "term": "虚断",
+      "en": "Virtual open",
+      "text": "运放的输入端几乎不取电流。",
+      "lesson": "analog/opamp-basics"
+    },
+    {
+      "term": "比较器",
+      "en": "Comparator",
+      "text": "比较两个电压谁高，输出高或低电平。",
+      "lesson": "analog/opamp-basics"
+    },
+    {
+      "term": "负反馈",
+      "en": "Negative feedback",
+      "text": "把输出的一部分反相送回输入，牺牲增益换来稳定和精确。",
+      "lesson": "analog/opamp-basics"
+    },
+    {
+      "term": "静态工作点",
+      "en": "Q point, bias point",
+      "text": "没有输入信号时放大管的电压电流。设在线性区中间，信号才能不失真地摆动。",
+      "lesson": "analog/transistor-amplifier"
+    },
+    {
+      "term": "整流",
+      "en": "Rectification",
+      "text": "把交流变成单方向的脉动直流，通常用二极管或整流桥。",
+      "lesson": "power/rectifiers"
+    },
+    {
+      "term": "纹波",
+      "en": "Ripple",
+      "text": "直流电源输出上残留的周期性波动。",
+      "lesson": "power/rectifiers"
+    },
+    {
+      "term": "LDO",
+      "en": "Low-dropout regulator",
+      "text": "低压差线性稳压器。简单安静，但多余的电压全变成热。",
+      "lesson": "power/linear-regulators"
+    },
+    {
+      "term": "压差",
+      "en": "Dropout voltage",
+      "text": "线性稳压器正常工作所需的最小输入输出电压差。",
+      "lesson": "power/linear-regulators"
+    },
+    {
+      "term": "Buck",
+      "en": "Step-down converter",
+      "text": "降压型开关电源：用开关管、电感和电容高效地把电压降下来。",
+      "lesson": "power/switching-regulators"
+    },
+    {
+      "term": "Boost",
+      "en": "Step-up converter",
+      "text": "升压型开关电源：先让电感储能，再把它叠加到输入上得到更高电压。",
+      "lesson": "power/switching-regulators"
+    },
+    {
+      "term": "mAh",
+      "en": "Milliamp-hour",
+      "text": "电池容量单位。2000 mAh 表示以 200 mA 放电大约能用 10 小时。",
+      "lesson": "power/batteries"
+    },
+    {
+      "term": "逻辑电平",
+      "en": "Logic level",
+      "text": "数字电路里代表 0 和 1 的电压范围，例如 3.3 V 系统里高于 2 V 算高电平。",
+      "lesson": "digital/logic-gates"
+    },
+    {
+      "term": "真值表",
+      "en": "Truth table",
+      "text": "列出所有输入组合及其对应输出的表格。",
+      "lesson": "digital/logic-gates"
+    },
+    {
+      "term": "触发器",
+      "en": "Flip-flop",
+      "text": "能记住 1 位数据的电路，只在时钟边沿更新。",
+      "lesson": "digital/sequential"
+    },
+    {
+      "term": "ADC",
+      "en": "Analog-to-digital converter",
+      "text": "模数转换器：把电压量化成数字。位数决定分辨率。",
+      "lesson": "digital/adc-dac"
+    },
+    {
+      "term": "DAC",
+      "en": "Digital-to-analog converter",
+      "text": "数模转换器：把数字变回电压。",
+      "lesson": "digital/adc-dac"
+    },
+    {
+      "term": "采样率",
+      "en": "Sample rate",
+      "text": "每秒采样的次数。必须高于信号最高频率的 2 倍，否则会混叠。",
+      "lesson": "digital/adc-dac"
+    },
+    {
+      "term": "混叠",
+      "en": "Aliasing",
+      "text": "采样太慢时，高频信号被错认成低频信号的现象。",
+      "lesson": "digital/adc-dac"
+    },
+    {
+      "term": "PWM",
+      "en": "Pulse-width modulation",
+      "text": "脉宽调制：用快速开关的占空比来控制平均电压或功率。",
+      "lesson": "digital/pwm"
+    },
+    {
+      "term": "GPIO",
+      "en": "General-purpose input/output",
+      "text": "单片机的通用输入输出引脚，可由程序设为输入或输出。",
+      "lesson": "mcu/gpio"
+    },
+    {
+      "term": "上拉电阻",
+      "en": "Pull-up resistor",
+      "text": "把信号线经电阻接到电源，让它在没人驱动时保持高电平。",
+      "lesson": "mcu/gpio"
+    },
+    {
+      "term": "开漏",
+      "en": "Open drain",
+      "text": "只能把线拉低、不能主动拉高的输出方式，要配上拉电阻。多个设备可以共用一根线。",
+      "lesson": "mcu/gpio"
+    },
+    {
+      "term": "推挽",
+      "en": "Push-pull",
+      "text": "既能主动输出高电平又能主动输出低电平的输出方式。",
+      "lesson": "mcu/gpio"
+    },
+    {
+      "term": "消抖",
+      "en": "Debounce",
+      "text": "机械按键按下时触点会弹跳几毫秒，用电容或软件延时滤掉这些抖动。",
+      "lesson": "mcu/gpio"
+    },
+    {
+      "term": "UART",
+      "en": "Universal asynchronous receiver-transmitter",
+      "text": "异步串口：TX、RX 两根线，双方约定波特率，不需要时钟线。",
+      "lesson": "mcu/uart"
+    },
+    {
+      "term": "波特率",
+      "en": "Baud rate",
+      "text": "串口每秒传输的码元数，常用 9600 和 115200。",
+      "lesson": "mcu/uart"
+    },
+    {
+      "term": "I²C",
+      "en": "Inter-integrated circuit",
+      "text": "两线制总线（SDA、SCL），靠地址区分多个从机，开漏输出加上拉。",
+      "lesson": "mcu/i2c"
+    },
+    {
+      "term": "SPI",
+      "en": "Serial peripheral interface",
+      "text": "四线同步总线（SCK、MOSI、MISO、CS），速度快，每个从机一根片选。",
+      "lesson": "mcu/spi"
+    },
+    {
+      "term": "差分信号",
+      "en": "Differential signaling",
+      "text": "用两根线上的电压差表示信号，共同受到的干扰互相抵消。CAN、RS-485、USB 都用它。",
+      "lesson": "mcu/buses-overview"
+    },
+    {
+      "term": "灵敏度",
+      "en": "Sensitivity",
+      "text": "传感器输出变化量与被测量变化量之比。",
+      "lesson": "sensors/sensor-basics"
+    },
+    {
+      "term": "NTC",
+      "en": "Negative temperature coefficient thermistor",
+      "text": "负温度系数热敏电阻：温度越高阻值越小。",
+      "lesson": "sensors/temperature"
+    },
+    {
+      "term": "惠斯通电桥",
+      "en": "Wheatstone bridge",
+      "text": "四只电阻组成的电桥，把微小的阻值变化转成差分电压。",
+      "lesson": "sensors/force-environment"
+    },
+    {
+      "term": "IMU",
+      "en": "Inertial measurement unit",
+      "text": "惯性测量单元：加速度计加陀螺仪，有的还带磁力计。",
+      "lesson": "sensors/motion"
+    },
+    {
+      "term": "霍尔效应",
+      "en": "Hall effect",
+      "text": "磁场让流过导体的电流偏转，在侧面产生电压。用来测磁场、位置和电流。",
+      "lesson": "sensors/motion"
+    },
+    {
+      "term": "波长",
+      "en": "Wavelength, λ",
+      "text": "电磁波一个周期在空间里走过的距离，λ = c / f。",
+      "lesson": "rf/em-waves"
+    },
+    {
+      "term": "调制",
+      "en": "Modulation",
+      "text": "让载波的幅度、频率或相位随信息变化，把信息搬到适合传输的频率上。",
+      "lesson": "rf/modulation"
+    },
+    {
+      "term": "dBm",
+      "en": "Decibel-milliwatts",
+      "text": "以 1 mW 为基准的功率对数单位。0 dBm = 1 mW，20 dBm = 100 mW。",
+      "lesson": "rf/link-budget"
+    },
+    {
+      "term": "dBi",
+      "en": "Decibels relative to isotropic",
+      "text": "天线增益单位，相对于向各方向均匀辐射的理想点源。",
+      "lesson": "rf/antennas"
+    },
+    {
+      "term": "特征阻抗",
+      "en": "Characteristic impedance",
+      "text": "传输线本身的阻抗，由几何尺寸和介质决定，射频里通常是 50 Ω。",
+      "lesson": "rf/transmission-lines"
+    },
+    {
+      "term": "驻波比",
+      "en": "VSWR",
+      "text": "衡量负载与传输线匹配程度的指标。1 是完美匹配，越大反射越多。",
+      "lesson": "rf/transmission-lines"
+    },
+    {
+      "term": "阻抗匹配",
+      "en": "Impedance matching",
+      "text": "让源、传输线和负载的阻抗相等，功率才能全部送到负载而不被反射。",
+      "lesson": "rf/transmission-lines"
+    },
+    {
+      "term": "接收灵敏度",
+      "en": "Receiver sensitivity",
+      "text": "接收机还能正确解调的最小信号功率，例如 −95 dBm。",
+      "lesson": "rf/link-budget"
+    },
+    {
+      "term": "位号",
+      "en": "Reference designator",
+      "text": "原理图上每个元件的编号：R1、C3、U2、Q1。",
+      "lesson": "schematics/symbols"
+    },
+    {
+      "term": "网络标号",
+      "en": "Net label",
+      "text": "给导线起的名字。同名的导线即使没画连线，也是连在一起的。",
+      "lesson": "schematics/reading-schematics"
+    },
+    {
+      "term": "数据手册",
+      "en": "Datasheet",
+      "text": "厂商给出的器件说明书：引脚、极限参数、电气特性和典型应用电路。",
+      "lesson": "schematics/datasheets"
+    },
+    {
+      "term": "ESD",
+      "en": "Electrostatic discharge",
+      "text": "静电放电。人体带的静电足以击穿芯片引脚，对外接口要加保护器件。",
+      "lesson": "schematics/common-blocks"
+    },
+    {
+      "term": "TVS",
+      "en": "Transient voltage suppressor",
+      "text": "瞬态电压抑制二极管：电压一超标就迅速导通，把浪涌和静电钳住。",
+      "lesson": "components/switches-relays"
+    },
+    {
+      "term": "BOM",
+      "en": "Bill of materials",
+      "text": "物料清单：板子上每种元件的型号、数量和位号。",
+      "lesson": "design/design-flow"
+    },
+    {
+      "term": "封装",
+      "en": "Package, footprint",
+      "text": "元件的外形和引脚排列，比如 0603、SOT-23、QFN-32。PCB 上对应的焊盘图形也叫封装。",
+      "lesson": "design/pcb-basics"
+    },
+    {
+      "term": "过孔",
+      "en": "Via",
+      "text": "PCB 上连接不同层走线的金属化小孔。",
+      "lesson": "design/pcb-basics"
+    },
+    {
+      "term": "回流路径",
+      "en": "Return path",
+      "text": "电流从负载流回电源的路。高频电流会紧贴着信号线下方的地平面走。",
+      "lesson": "design/layout-emc"
+    },
+    {
+      "term": "EMC",
+      "en": "Electromagnetic compatibility",
+      "text": "电磁兼容：设备既不干扰别人，也不怕被别人干扰。",
+      "lesson": "design/layout-emc"
+    },
+    {
+      "term": "示波器",
+      "en": "Oscilloscope",
+      "text": "把电压随时间的变化画成波形的仪器。",
+      "lesson": "design/measurement"
+    }
+  ]
+}

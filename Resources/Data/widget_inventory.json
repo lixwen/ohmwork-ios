@@ -1,0 +1,689 @@
+{
+  "widgets": {
+    "AdcLab": [
+      {
+        "lesson": "digital/adc-dac",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "AntennaLengthLab": [
+      {
+        "lesson": "rf/antennas",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "AveragingLab": [
+      {
+        "lesson": "sensors/sensor-basics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "BatteryLab": [
+      {
+        "lesson": "power/batteries",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "BatteryLifeLab": [
+      {
+        "lesson": "basics/power-energy",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "BinaryAdderLab": [
+      {
+        "lesson": "digital/combinational",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "BjtSwitchLab": [
+      {
+        "lesson": "semiconductors/bjt",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "BlockExplorerLab": [
+      {
+        "lesson": "schematics/common-blocks",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "BuckBoostLab": [
+      {
+        "lesson": "power/switching-regulators",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ChargeLab": [
+      {
+        "lesson": "power/batteries",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ColorCodeLab": [
+      {
+        "lesson": "components/resistors",
+        "props": {},
+        "inFigure": false
+      },
+      {
+        "lesson": "_tools",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "CommonEmitterLab": [
+      {
+        "lesson": "analog/transistor-amplifier",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ComparatorLab": [
+      {
+        "lesson": "analog/opamp-basics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ConstellationLab": [
+      {
+        "lesson": "rf/modulation",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "CounterShiftLab": [
+      {
+        "lesson": "digital/sequential",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DFlipFlopLab": [
+      {
+        "lesson": "digital/sequential",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DatasheetCheckLab": [
+      {
+        "lesson": "schematics/datasheets",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DebounceLab": [
+      {
+        "lesson": "mcu/gpio",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DecibelLab": [
+      {
+        "lesson": "ac-signals/spectrum",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DecouplingLab": [
+      {
+        "lesson": "schematics/common-blocks",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DeratingFigure": [
+      {
+        "lesson": "schematics/datasheets",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "DesignFlowLab": [
+      {
+        "lesson": "design/design-flow",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DifferentialLab": [
+      {
+        "lesson": "mcu/buses-overview",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DiodeCurveLab": [
+      {
+        "lesson": "semiconductors/diodes",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "DipolePatternLab": [
+      {
+        "lesson": "rf/antennas",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "EncoderLab": [
+      {
+        "lesson": "sensors/motion",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "FollowerLab": [
+      {
+        "lesson": "analog/opamp-basics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "FourierLab": [
+      {
+        "lesson": "ac-signals/spectrum",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "FuseLab": [
+      {
+        "lesson": "components/switches-relays",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "GainBandwidthLab": [
+      {
+        "lesson": "analog/opamp-circuits",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "I2cBusFigure": [
+      {
+        "lesson": "mcu/i2c",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "I2cFrameLab": [
+      {
+        "lesson": "mcu/i2c",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "I2cPullupLab": [
+      {
+        "lesson": "mcu/i2c",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ImpedancePhaseLab": [
+      {
+        "lesson": "ac-signals/impedance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "InductorKickLab": [
+      {
+        "lesson": "components/inductors",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "KclNodeLab": [
+      {
+        "lesson": "basics/voltage-divider",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LdoLab": [
+      {
+        "lesson": "power/linear-regulators",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LdrLab": [
+      {
+        "lesson": "sensors/light-distance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LedResistorLab": [
+      {
+        "lesson": "semiconductors/leds-zeners",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LinkBudgetLab": [
+      {
+        "lesson": "rf/link-budget",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LoggerBlockDiagram": [
+      {
+        "lesson": "design/design-flow",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "LogicGateLab": [
+      {
+        "lesson": "digital/logic-gates",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LogicLevelLab": [
+      {
+        "lesson": "digital/logic-gates",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "LoopInductanceLab": [
+      {
+        "lesson": "design/layout-emc",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ModulationLab": [
+      {
+        "lesson": "rf/modulation",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "MosfetGateFigure": [
+      {
+        "lesson": "semiconductors/mosfet",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "MosfetSwitchLab": [
+      {
+        "lesson": "semiconductors/mosfet",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "MultimeterLab": [
+      {
+        "lesson": "design/measurement",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "NetLabelFigure": [
+      {
+        "lesson": "schematics/reading-schematics",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "NtcLab": [
+      {
+        "lesson": "sensors/temperature",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "OhmsLawLab": [
+      {
+        "lesson": "basics/ohms-law",
+        "props": {},
+        "inFigure": false
+      },
+      {
+        "lesson": "_home",
+        "props": {
+          "compact": true
+        },
+        "inFigure": false
+      }
+    ],
+    "OpampGainLab": [
+      {
+        "lesson": "analog/opamp-circuits",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "OutputStageLab": [
+      {
+        "lesson": "mcu/gpio",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "PhaseShiftLab": [
+      {
+        "lesson": "ac-signals/waveforms",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "PowerBudgetLab": [
+      {
+        "lesson": "design/design-flow",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "PowerGroundFigure": [
+      {
+        "lesson": "schematics/symbols",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "PowerLab": [
+      {
+        "lesson": "basics/power-energy",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "PullResistorLab": [
+      {
+        "lesson": "mcu/gpio",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "PwmLab": [
+      {
+        "lesson": "digital/pwm",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "RcChargeLab": [
+      {
+        "lesson": "components/capacitors",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "RcFilterLab": [
+      {
+        "lesson": "ac-signals/rc-filters",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ReactanceLab": [
+      {
+        "lesson": "ac-signals/impedance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "RectifierLab": [
+      {
+        "lesson": "power/rectifiers",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ReflectionLab": [
+      {
+        "lesson": "rf/transmission-lines",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "RelayDriverFigure": [
+      {
+        "lesson": "components/switches-relays",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "RelayLab": [
+      {
+        "lesson": "components/switches-relays",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ResonanceLab": [
+      {
+        "lesson": "ac-signals/resonance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ReturnPathLab": [
+      {
+        "lesson": "design/layout-emc",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "RingingLab": [
+      {
+        "lesson": "ac-signals/resonance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SchematicWalkLab": [
+      {
+        "lesson": "schematics/reading-schematics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SchmittLab": [
+      {
+        "lesson": "analog/oscillators-555",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ScopeLab": [
+      {
+        "lesson": "design/measurement",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SensorChainLab": [
+      {
+        "lesson": "sensors/sensor-basics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SeriesParallelLab": [
+      {
+        "lesson": "basics/series-parallel",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SevenSegLab": [
+      {
+        "lesson": "digital/combinational",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SmdCodeLab": [
+      {
+        "lesson": "components/resistors",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SpiBusFigure": [
+      {
+        "lesson": "mcu/spi",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "SpiLab": [
+      {
+        "lesson": "mcu/spi",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "StackupLab": [
+      {
+        "lesson": "design/pcb-basics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SwitchSidesFigure": [
+      {
+        "lesson": "semiconductors/bjt",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "SymbolQuizLab": [
+      {
+        "lesson": "schematics/symbols",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "SymbolStylesFigure": [
+      {
+        "lesson": "schematics/symbols",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "SymbolVariantsFigure": [
+      {
+        "lesson": "schematics/symbols",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "TiltLab": [
+      {
+        "lesson": "sensors/motion",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "Timer555Inside": [
+      {
+        "lesson": "analog/oscillators-555",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "Timer555Lab": [
+      {
+        "lesson": "analog/oscillators-555",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "TraceWidthLab": [
+      {
+        "lesson": "design/pcb-basics",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "UartFrameLab": [
+      {
+        "lesson": "mcu/uart",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "UartWiringFigure": [
+      {
+        "lesson": "mcu/uart",
+        "props": {},
+        "inFigure": true
+      }
+    ],
+    "UltrasonicLab": [
+      {
+        "lesson": "sensors/light-distance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "VoltageDividerLab": [
+      {
+        "lesson": "basics/voltage-divider",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "WaterCircuitLab": [
+      {
+        "lesson": "basics/voltage-current-resistance",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "WaveformLab": [
+      {
+        "lesson": "ac-signals/waveforms",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "WavelengthLab": [
+      {
+        "lesson": "rf/em-waves",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "WheatstoneLab": [
+      {
+        "lesson": "sensors/force-environment",
+        "props": {},
+        "inFigure": false
+      }
+    ],
+    "ZenerLab": [
+      {
+        "lesson": "semiconductors/leds-zeners",
+        "props": {},
+        "inFigure": false
+      }
+    ]
+  },
+  "count": 96
+}

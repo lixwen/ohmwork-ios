@@ -1,0 +1,188 @@
+{
+  "groups": [
+    {
+      "label": "元件",
+      "tools": [
+        {
+          "id": "color-code",
+          "title": "电阻色环",
+          "keywords": [
+            "color code",
+            "resistor",
+            "色环",
+            "色码",
+            "读数",
+            "E24",
+            "E96"
+          ],
+          "lesson": "components/resistors",
+          "sfSymbol": "paintpalette.fill",
+          "lucideIcon": "Palette"
+        },
+        {
+          "id": "led",
+          "title": "LED 限流电阻",
+          "keywords": [
+            "LED",
+            "限流电阻",
+            "current limiting",
+            "压降"
+          ],
+          "lesson": "semiconductors/leds-zeners",
+          "sfSymbol": "lightbulb.fill",
+          "lucideIcon": "Lightbulb"
+        },
+        {
+          "id": "series-parallel",
+          "title": "电阻串联与并联",
+          "keywords": [
+            "series",
+            "parallel",
+            "串联",
+            "并联",
+            "等效电阻"
+          ],
+          "lesson": "basics/series-parallel",
+          "sfSymbol": "square.stack.3d.up",
+          "lucideIcon": "Combine"
+        }
+      ]
+    },
+    {
+      "label": "电路",
+      "tools": [
+        {
+          "id": "ohm",
+          "title": "欧姆定律与功率",
+          "keywords": [
+            "ohm's law",
+            "V=IR",
+            "欧姆",
+            "电流",
+            "电压",
+            "功率"
+          ],
+          "lesson": "basics/ohms-law",
+          "sfSymbol": "omega",
+          "lucideIcon": "Omega"
+        },
+        {
+          "id": "divider",
+          "title": "分压器",
+          "keywords": [
+            "voltage divider",
+            "分压",
+            "分压电阻"
+          ],
+          "lesson": "basics/voltage-divider",
+          "sfSymbol": "divide.circle",
+          "lucideIcon": "Divide"
+        },
+        {
+          "id": "battery",
+          "title": "电池续航",
+          "keywords": [
+            "battery",
+            "mAh",
+            "续航",
+            "电池"
+          ],
+          "lesson": "basics/power-energy",
+          "sfSymbol": "battery.75percent",
+          "lucideIcon": "BatteryMedium"
+        }
+      ]
+    },
+    {
+      "label": "交流与射频",
+      "tools": [
+        {
+          "id": "rc",
+          "title": "RC 时间常数与截止频率",
+          "keywords": [
+            "RC",
+            "time constant",
+            "cutoff",
+            "时间常数",
+            "截止频率",
+            "滤波"
+          ],
+          "lesson": "ac-signals/rc-filters",
+          "sfSymbol": "hourglass",
+          "lucideIcon": "Hourglass"
+        },
+        {
+          "id": "lc",
+          "title": "LC 谐振频率",
+          "keywords": [
+            "LC",
+            "resonance",
+            "谐振",
+            "谐振频率"
+          ],
+          "lesson": "ac-signals/resonance",
+          "sfSymbol": "water.waves",
+          "lucideIcon": "Waves"
+        },
+        {
+          "id": "decibel",
+          "title": "分贝换算",
+          "keywords": [
+            "dB",
+            "dBm",
+            "decibel",
+            "分贝"
+          ],
+          "lesson": "ac-signals/spectrum",
+          "sfSymbol": "speaker.wave.2.fill",
+          "lucideIcon": "Volume2"
+        },
+        {
+          "id": "wavelength",
+          "title": "频率与波长",
+          "keywords": [
+            "wavelength",
+            "frequency",
+            "波长",
+            "天线",
+            "antenna"
+          ],
+          "lesson": "rf/em-waves",
+          "sfSymbol": "antenna.radiowaves.left.and.right",
+          "lucideIcon": "RadioTower"
+        }
+      ]
+    },
+    {
+      "label": "数字与定时",
+      "tools": [
+        {
+          "id": "adc",
+          "title": "ADC 分辨率",
+          "keywords": [
+            "ADC",
+            "LSB",
+            "分辨率",
+            "参考电压"
+          ],
+          "lesson": "digital/adc-dac",
+          "sfSymbol": "number.square",
+          "lucideIcon": "Binary"
+        },
+        {
+          "id": "555",
+          "title": "555 无稳态振荡",
+          "keywords": [
+            "555",
+            "astable",
+            "振荡",
+            "占空比"
+          ],
+          "lesson": "analog/oscillators-555",
+          "sfSymbol": "timer",
+          "lucideIcon": "Timer"
+        }
+      ]
+    }
+  ]
+}
